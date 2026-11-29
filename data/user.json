@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1795974255581,
+ "updatedAt": 1795974296145,
  "place": "auto",
  "places": [],
  "here": {
@@ -146,7 +146,13 @@
      "id": "i5usyhcibt",
      "name": "Exam 3",
      "weight": "20",
-     "scores": []
+     "scores": [
+      {
+       "name": "Exam 3",
+       "pts": "72",
+       "max": "100"
+      }
+     ]
     },
     {
      "id": "g5c11oopbq",
