@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-29T18:51:40Z",
+ "updated": "2026-11-29T20:24:26Z",
  "places": {
   "villanova": {
    "name": "Villanova",
    "days": [
     {
      "date": "2026-11-29",
-     "hi": 55,
+     "hi": 56,
      "lo": 39,
-     "rain_pct": 7,
+     "rain_pct": 6,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 11,
+     "wind_max_mph": 10,
      "rain_hours": []
     },
     {
      "date": "2026-11-30",
      "hi": 58,
-     "lo": 35,
-     "rain_pct": 95,
-     "rain_in": 0.594,
+     "lo": 36,
+     "rain_pct": 97,
+     "rain_in": 0.724,
      "code": 63,
-     "wind_max_mph": 20,
+     "wind_max_mph": 19,
      "rain_hours": [
       "02:00",
       "03:00",
@@ -38,7 +38,7 @@
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 11,
+     "wind_max_mph": 10,
      "rain_hours": []
     },
     {
@@ -102,7 +102,7 @@
    "days": [
     {
      "date": "2026-11-29",
-     "hi": 58,
+     "hi": 60,
      "lo": 39,
      "rain_pct": 5,
      "rain_in": 0.0,
@@ -112,12 +112,12 @@
     },
     {
      "date": "2026-11-30",
-     "hi": 57,
-     "lo": 34,
-     "rain_pct": 94,
-     "rain_in": 0.791,
+     "hi": 56,
+     "lo": 36,
+     "rain_pct": 95,
+     "rain_in": 0.732,
      "code": 63,
-     "wind_max_mph": 15,
+     "wind_max_mph": 17,
      "rain_hours": [
       "03:00",
       "04:00",
@@ -131,7 +131,7 @@
     {
      "date": "2026-12-01",
      "hi": 48,
-     "lo": 33,
+     "lo": 32,
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
@@ -201,7 +201,7 @@
      "date": "2026-11-29",
      "hi": 56,
      "lo": 39,
-     "rain_pct": 5,
+     "rain_pct": 7,
      "rain_in": 0.0,
      "code": 3,
      "wind_max_mph": 15,
@@ -211,10 +211,10 @@
      "date": "2026-11-30",
      "hi": 60,
      "lo": 38,
-     "rain_pct": 99,
-     "rain_in": 0.906,
+     "rain_pct": 100,
+     "rain_in": 1.11,
      "code": 65,
-     "wind_max_mph": 19,
+     "wind_max_mph": 18,
      "rain_hours": [
       "02:00",
       "03:00",
@@ -232,7 +232,7 @@
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 10,
+     "wind_max_mph": 12,
      "rain_hours": []
     },
     {
@@ -319,7 +319,7 @@
      "hour": "14:00",
      "ft": 5.0,
      "period_s": 6,
-     "wind_mph": 18,
+     "wind_mph": 16,
      "wind": "offshore"
     },
     "max_ft": 5.2,
@@ -335,7 +335,7 @@
      "hour": "06:00",
      "ft": 2.8,
      "period_s": 5,
-     "wind_mph": 9,
+     "wind_mph": 7,
      "wind": "offshore"
     },
     "max_ft": 2.8,
