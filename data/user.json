@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1795999929027,
+ "updatedAt": 1796077266430,
  "place": "auto",
  "places": [],
  "here": {
@@ -350,7 +350,13 @@
      "id": "ejvwrlals8",
      "name": "Midterm Exam 2",
      "weight": "20",
-     "scores": []
+     "scores": [
+      {
+       "name": "Midterm Exam 2",
+       "pts": "70.6",
+       "max": "100"
+      }
+     ]
     },
     {
      "id": "f3fszsltc0",
