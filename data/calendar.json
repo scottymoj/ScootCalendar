@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:49:44Z",
+ "updated": "2026-11-30T22:20:16Z",
  "events": [
   {
    "id": "o5580e895cb",
@@ -818,6 +818,18 @@
    "feed": "outlook#6"
   },
   {
+   "id": "oa37131792c",
+   "src": "outlook",
+   "title": "Exam 2 Retake",
+   "start": "2026-12-12T17:30-05:00",
+   "end": "2026-12-12T18:40-05:00",
+   "allDay": false,
+   "location": "",
+   "notes": "",
+   "cal": "Statistics",
+   "feed": "outlook#10"
+  },
+  {
    "id": "o9a9fd5558f",
    "src": "outlook",
    "title": "History Final Exam",
@@ -869,9 +881,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 72,
+   "count": 73,
    "feeds": 12,
-   "at": "2026-11-30T21:49:48Z"
+   "at": "2026-11-30T22:20:18Z"
   },
   "brightspace": {
    "ok": false,
