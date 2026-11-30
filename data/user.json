@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796077548128,
+ "updatedAt": 1796077602119,
  "place": "auto",
  "places": [],
  "here": {
@@ -163,11 +163,6 @@
        "name": "Unit 9 Data Collection",
        "pts": "20",
        "max": "20"
-      },
-      {
-       "name": "Exam 4",
-       "pts": "71",
-       "max": "80"
       }
      ]
     },
