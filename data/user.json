@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796077541976,
+ "updatedAt": 1796077548128,
  "place": "auto",
  "places": [],
  "here": {
@@ -166,7 +166,7 @@
       },
       {
        "name": "Exam 4",
-       "pts": "70",
+       "pts": "71",
        "max": "80"
       }
      ]
