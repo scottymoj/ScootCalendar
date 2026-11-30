@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796077266430,
+ "updatedAt": 1796077340678,
  "place": "auto",
  "places": [],
  "here": {
@@ -263,7 +263,13 @@
      "id": "2e072b5wfu",
      "name": "Quiz 3",
      "weight": "20",
-     "scores": []
+     "scores": [
+      {
+       "name": "Quiz 3",
+       "pts": "85",
+       "max": "100"
+      }
+     ]
     },
     {
      "id": "7g3ljeg3i6",
