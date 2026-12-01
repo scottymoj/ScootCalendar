@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-01T03:02:48Z",
+ "updated": "2026-12-01T20:52:22Z",
  "events": [
-  {
-   "id": "o5580e895cb",
-   "src": "outlook",
-   "title": "World History",
-   "start": "2026-11-09T11:45-05:00",
-   "end": "2026-11-09T12:35-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 212",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o74d70a7b53",
-   "src": "outlook",
-   "title": "Business Statitsics",
-   "start": "2026-11-09T16:45-05:00",
-   "end": "2026-11-09T18:00-05:00",
-   "allDay": false,
-   "location": "Mendel Hall 258",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oee623dc36f",
-   "src": "outlook",
-   "title": "Class Regstration",
-   "start": "2026-11-09T18:30-05:00",
-   "end": "2026-11-09T19:30-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "o9d26b72f9f",
    "src": "outlook",
@@ -542,6 +506,18 @@
    "feed": "outlook#2"
   },
   {
+   "id": "o3d54df7360",
+   "src": "outlook",
+   "title": "Make up Lab",
+   "start": "2026-12-01",
+   "end": "2026-12-02",
+   "allDay": true,
+   "location": "Mendel Hall 4th Floor Observatory",
+   "notes": "8:00 PM to 10:00 PM\n\nObserve at least 3 objects\n\n3–5-page paper, double-spaced, on the observed objects",
+   "cal": "Physics",
+   "feed": "outlook#6"
+  },
+  {
    "id": "o855941f79c",
    "src": "outlook",
    "title": "Email Professor for Make-up Exam information",
@@ -588,18 +564,6 @@
    "notes": "",
    "cal": "Calendar",
    "feed": "outlook#2"
-  },
-  {
-   "id": "o82be21e353",
-   "src": "outlook",
-   "title": "Make up Lab",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "allDay": true,
-   "location": "Mendel Hall 4th Floor Observatory",
-   "notes": "8:00 PM to 10:00 PM\n\nObserve at least 3 objects\n\n3–5-page paper, double-spaced, on the observed objects",
-   "cal": "Physics",
-   "feed": "outlook#6"
   },
   {
    "id": "of152e5a6ac",
@@ -722,25 +686,13 @@
    "feed": "outlook#2"
   },
   {
-   "id": "oe216ad372d",
+   "id": "o0bb64cf42f",
    "src": "outlook",
-   "title": "Physics",
-   "start": "2026-12-08T11:30-05:00",
-   "end": "2026-12-08T12:45-05:00",
+   "title": "World History",
+   "start": "2026-12-08T11:45-05:00",
+   "end": "2026-12-08T12:35-05:00",
    "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o80aa0a2280",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-12-08T14:30-05:00",
-   "end": "2026-12-08T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
+   "location": "Tolentine Hall 212",
    "notes": "",
    "cal": "Calendar",
    "feed": "outlook#2"
@@ -905,9 +857,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 75,
+   "count": 71,
    "feeds": 12,
-   "at": "2026-12-01T03:02:50Z"
+   "at": "2026-12-01T20:52:24Z"
   },
   "brightspace": {
    "ok": false,
