@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796156595071,
+ "updatedAt": 1796156599239,
  "place": "auto",
  "places": [],
  "here": {
@@ -368,13 +368,7 @@
      "id": "f3fszsltc0",
      "name": "Final Exam",
      "weight": "25",
-     "scores": [
-      {
-       "name": "Final Exam",
-       "pts": "80",
-       "max": "100"
-      }
-     ]
+     "scores": []
     }
    ],
    "guides": []
