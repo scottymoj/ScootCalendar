@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:20:16Z",
+ "updated": "2026-12-01T03:02:48Z",
  "events": [
   {
    "id": "o5580e895cb",
@@ -542,6 +542,30 @@
    "feed": "outlook#2"
   },
   {
+   "id": "o855941f79c",
+   "src": "outlook",
+   "title": "Email Professor for Make-up Exam information",
+   "start": "2026-12-01",
+   "end": "2026-12-02",
+   "allDay": true,
+   "location": "",
+   "notes": "",
+   "cal": "Statistics",
+   "feed": "outlook#10"
+  },
+  {
+   "id": "oe4e5b25ee0",
+   "src": "outlook",
+   "title": "Submit Stats HW",
+   "start": "2026-12-01",
+   "end": "2026-12-02",
+   "allDay": true,
+   "location": "",
+   "notes": "",
+   "cal": "Statistics",
+   "feed": "outlook#10"
+  },
+  {
    "id": "o0d0b4e6cc7",
    "src": "outlook",
    "title": "Physics",
@@ -881,9 +905,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 73,
+   "count": 75,
    "feeds": 12,
-   "at": "2026-11-30T22:20:18Z"
+   "at": "2026-12-01T03:02:50Z"
   },
   "brightspace": {
    "ok": false,
