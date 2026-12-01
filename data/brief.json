@@ -1,38 +1,39 @@
 {
-  "date": "2026-11-30",
-  "written_at": "2026-11-30T11:35:41Z",
-  "headline": "Stats Unit 9 Data Collection due today; MSE Project due Thursday",
-  "summary": "Light class day with World History at 11:45 AM and Stats at 4:45 PM. Rain clears by 7 AM, so the open afternoon is yours for the MSE Project and Thursday's work.",
+  "date": "2026-12-01",
+  "written_at": "2026-12-01T11:36:08Z",
+  "headline": "Submit Stats HW and email your prof about the retake",
+  "summary": "Two classes today, Physics at 11:30 AM and Macro at 2:30 PM, with a dry, cold day (high 45). This is a heavy week: lab Wednesday night and the MSE Project due Thursday.",
   "today": [
-    "Rain ends by 7 AM; high 57, windy (gusts to 18 mph)",
-    "11:45 AM World History, Tolentine Hall 212",
-    "4:45 PM Business Statistics, Mendel Hall 258 (until 6:00 PM)",
-    "Due today: Statistics Unit 9 Data Collection"
+    "Dry and cloudy, high 45, low 35",
+    "11:30 AM Physics, John Berry Hall 213 (until 12:45 PM)",
+    "2:30 PM Macroeconomics, Bartley Hall 2044 (until 3:45 PM)",
+    "Due today: Submit Stats HW",
+    "To do today: Email Stats professor for make up exam information"
   ],
   "heads_up": [
-    "Stats is about 85.7% on entered scores, under your B+ target (Exam 3 was 72)",
-    "Not checked off: Email Mr. Dowd (Nov 17) and Send Emails (Nov 20)",
-    "Wed Physics make up lab runs 8 to 10 PM, plus a 3 to 5 page paper",
-    "Econ Exam 2 and Stats Exam 2 scores aren't entered yet, so grades are partial"
+    "Stats Unit 9 Data Collection (due yesterday) isn't checked off",
+    "Macro is about 83.5% on entered work; 87% needs about 96 on the final",
+    "Stats is about 85.7% (Exam 3 was 72), under your B+ target",
+    "Not checked off: Email Mr. Dowd (Nov 17) and Send Emails (Nov 20)"
   ],
   "upcoming": [
-    "Wed Dec 2: Physics make up lab, Mendel Hall 4th Floor Observatory, 8 PM",
+    "Wed Dec 2: Physics make up lab, Mendel 4th Floor Observatory, 8 to 10 PM",
     "Thu Dec 3: Physics MSE Project due; Stats Unit 9 Homework due",
     "Wed Dec 9: 3:00 PM Mr. Brandmeyer coffee chat (Zoom)",
-    "Thu Dec 10: Stats Unit 10 Homework due",
-    "Sat Dec 12: 8:30 AM Physics Final Exam",
-    "Mon Dec 14: 8:00 AM History Final Exam"
+    "Sat Dec 12: 8:30 AM Physics Final; 5:30 PM Stats Exam 2 Retake",
+    "Mon Dec 14: 8:00 AM History Final Exam",
+    "Tue Dec 15: 11:30 AM Business Statistics Final Exam"
   ],
   "recommendations": [
-    "Finish and submit Stats Unit 9 Data Collection before your 4:45 PM class",
-    "Use the afternoon gap for the MSE Project (11% of Physics), due Thursday",
-    "Prep the Wednesday lab: plan your 3 objects so the paper is quick to write",
-    "Enter your Econ Exam 2 and Stats Exam 2 scores to see where you stand",
-    "Start Physics final review this weekend; History final follows on Dec 14"
+    "Submit Stats HW and send the make up exam email before Physics at 11:30 AM",
+    "Finish or check off Unit 9 Data Collection; it counts toward a 20% Stats category",
+    "Spend this afternoon on the MSE Project (11% of Physics) so Thursday isn't a scramble",
+    "Plan your 3 lab objects tonight so Wednesday's 3 to 5 page paper goes fast",
+    "Dec 12 has the Physics final and Stats retake back to back; start Stats Exam 2 review now"
   ],
   "activity": {
-    "pick": "Run",
-    "title": "Easy 2-mile run between 1:00 and 4:00 PM",
-    "why": "No workout logged since Nov 15, the rain clears early, and your afternoon is open before Stats."
+    "pick": "Lift",
+    "title": "45 minute lift after Macro, around 4:00 PM",
+    "why": "Last logged workout was a short run on Nov 15; a cold 45 day suits the gym."
   }
 }
