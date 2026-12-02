@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796156599239,
+ "updatedAt": 1796175490191,
  "place": "auto",
  "places": [],
  "here": {
@@ -103,7 +103,13 @@
      "id": "9u6355crke",
      "name": "MSE Project",
      "weight": "11.1111",
-     "scores": []
+     "scores": [
+      {
+       "name": "#1",
+       "pts": "50",
+       "max": "50"
+      }
+     ]
     },
     {
      "id": "tgtldu240i",
