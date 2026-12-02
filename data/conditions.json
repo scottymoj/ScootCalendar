@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:25:54Z",
+ "updated": "2026-12-02T16:44:01Z",
  "places": {
   "villanova": {
    "name": "Villanova",
@@ -224,7 +224,7 @@
    "days": [
     {
      "date": "2026-12-02",
-     "hi": 47,
+     "hi": 48,
      "lo": 32,
      "rain_pct": 0,
      "rain_in": 0.0,
@@ -235,7 +235,7 @@
     {
      "date": "2026-12-03",
      "hi": 54,
-     "lo": 35,
+     "lo": 36,
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
