@@ -1,10 +1,7 @@
 {
- "updated": "2026-12-03T20:58:52Z",
- "ok": false,
- "errors": [
-  "body_battery: HTTPError 520",
-  "fitness_age: HTTPError 520"
- ],
+ "updated": "2026-12-03T21:31:41Z",
+ "ok": true,
+ "errors": [],
  "activities": [
   {
    "id": 25121220510,
@@ -986,6 +983,18 @@
   }
  ],
  "profile": {
+  "fitness_age": {
+   "fitness_age": 18.0,
+   "age": 20,
+   "previous": 18.0,
+   "vig_days": 0.1,
+   "vig_days_target": 3,
+   "vig_min": 14.6,
+   "vig_min_target": 75,
+   "rhr": 44,
+   "bmi": 22.5,
+   "bmi_target": 20.5
+  },
   "hr_zones": {
    "floors": [
     104,
