@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T18:45:16Z",
+ "updated": "2026-12-03T20:25:15Z",
  "places": {
   "villanova": {
    "name": "Villanova",
    "days": [
     {
      "date": "2026-12-03",
-     "hi": 54,
+     "hi": 56,
      "lo": 33,
      "rain_pct": 0,
      "rain_in": 0.0,
@@ -16,12 +16,12 @@
     },
     {
      "date": "2026-12-04",
-     "hi": 56,
+     "hi": 57,
      "lo": 42,
-     "rain_pct": 100,
-     "rain_in": 0.665,
-     "code": 65,
-     "wind_max_mph": 11,
+     "rain_pct": 89,
+     "rain_in": 0.37,
+     "code": 63,
+     "wind_max_mph": 10,
      "rain_hours": [
       "20:00",
       "21:00",
@@ -33,9 +33,9 @@
      "date": "2026-12-05",
      "hi": 63,
      "lo": 49,
-     "rain_pct": 96,
-     "rain_in": 0.622,
-     "code": 65,
+     "rain_pct": 84,
+     "rain_in": 0.315,
+     "code": 63,
      "wind_max_mph": 12,
      "rain_hours": [
       "00:00",
@@ -109,7 +109,7 @@
    "days": [
     {
      "date": "2026-12-03",
-     "hi": 54,
+     "hi": 57,
      "lo": 32,
      "rain_pct": 0,
      "rain_in": 0.0,
@@ -119,10 +119,10 @@
     },
     {
      "date": "2026-12-04",
-     "hi": 55,
+     "hi": 57,
      "lo": 41,
-     "rain_pct": 100,
-     "rain_in": 0.083,
+     "rain_pct": 82,
+     "rain_in": 0.13,
      "code": 61,
      "wind_max_mph": 8,
      "rain_hours": [
@@ -133,11 +133,11 @@
     {
      "date": "2026-12-05",
      "hi": 63,
-     "lo": 50,
+     "lo": 51,
      "rain_pct": 91,
-     "rain_in": 0.839,
-     "code": 65,
-     "wind_max_mph": 11,
+     "rain_in": 0.315,
+     "code": 63,
+     "wind_max_mph": 10,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -216,21 +216,21 @@
    "days": [
     {
      "date": "2026-12-03",
-     "hi": 54,
+     "hi": 56,
      "lo": 34,
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 6,
+     "wind_max_mph": 8,
      "rain_hours": []
     },
     {
      "date": "2026-12-04",
      "hi": 56,
-     "lo": 41,
-     "rain_pct": 82,
-     "rain_in": 0.031,
-     "code": 51,
+     "lo": 42,
+     "rain_pct": 71,
+     "rain_in": 0.043,
+     "code": 53,
      "wind_max_mph": 10,
      "rain_hours": [
       "22:00",
@@ -242,9 +242,9 @@
      "hi": 65,
      "lo": 54,
      "rain_pct": 97,
-     "rain_in": 2.818,
+     "rain_in": 0.665,
      "code": 65,
-     "wind_max_mph": 17,
+     "wind_max_mph": 14,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -359,10 +359,10 @@
     "best": {
      "score": 3,
      "label": "Fun",
-     "hour": "09:00",
-     "ft": 3.0,
+     "hour": "07:00",
+     "ft": 2.8,
      "period_s": 5,
-     "wind_mph": 6,
+     "wind_mph": 10,
      "wind": "offshore"
     },
     "max_ft": 3.0,
