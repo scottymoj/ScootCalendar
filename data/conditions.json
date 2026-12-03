@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:05:10Z",
+ "updated": "2026-12-03T18:45:16Z",
  "places": {
   "villanova": {
    "name": "Villanova",
@@ -18,7 +18,7 @@
      "date": "2026-12-04",
      "hi": 56,
      "lo": 42,
-     "rain_pct": 90,
+     "rain_pct": 100,
      "rain_in": 0.665,
      "code": 65,
      "wind_max_mph": 11,
@@ -121,7 +121,7 @@
      "date": "2026-12-04",
      "hi": 55,
      "lo": 41,
-     "rain_pct": 85,
+     "rain_pct": 100,
      "rain_in": 0.083,
      "code": 61,
      "wind_max_mph": 8,
@@ -228,7 +228,7 @@
      "date": "2026-12-04",
      "hi": 56,
      "lo": 41,
-     "rain_pct": 74,
+     "rain_pct": 82,
      "rain_in": 0.031,
      "code": 51,
      "wind_max_mph": 10,
