@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796331603120,
+ "updatedAt": 1796331607832,
  "place": "auto",
  "places": [],
  "here": {
@@ -118,7 +118,7 @@
      "scores": [
       {
        "name": "Final Exam",
-       "pts": "89",
+       "pts": "90",
        "max": "100"
       }
      ]
