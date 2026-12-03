@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": 1796313549142,
+ "updatedAt": 1796331550799,
  "place": "auto",
  "places": [],
  "here": {
@@ -115,7 +115,13 @@
      "id": "tgtldu240i",
      "name": "Final Exam",
      "weight": "22.2222",
-     "scores": []
+     "scores": [
+      {
+       "name": "Final Exam",
+       "pts": "70",
+       "max": "100"
+      }
+     ]
     }
    ],
    "guides": []
