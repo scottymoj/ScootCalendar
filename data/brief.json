@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-03",
-  "written_at": "2026-12-03T11:36:26Z",
-  "headline": "Three classes today, and two Dec 1 tasks still open",
-  "summary": "Back to back afternoon: Physics at 11:30 AM, Macro at 2:30 PM, Stats at 4:00 PM. Dry and cloudy, high 52, so the real work is clearing the make up lab and the Stats email.",
+  "date": "2026-12-04",
+  "written_at": "2026-12-04T11:35:55Z",
+  "headline": "Light Friday: one class, then start real finals prep",
+  "summary": "Only World History at 11:45 AM today, and it's mild and dry until late. Use the open afternoon to send the overdue Stats email and start studying for the Dec 12 double.",
   "today": [
-    "Cloudy and dry, high 52, low 33, wind up to 9 mph",
-    "Physics MSE Project due today (50/50 is already logged, just confirm it's in)",
-    "11:30 AM Physics, John Berry Hall 213 (until 12:45 PM)",
-    "2:30 PM Macroeconomics, Bartley Hall 2044 (until 3:45 PM)",
-    "4:00 PM Business Statistics, Tolentine Hall 303B (until 4:50 PM)"
+    "Cloudy and mild, high 58, low 42; rain holds off until about 10 PM",
+    "11:45 AM World History, Tolentine Hall 212 (until 12:35 PM)",
+    "Afternoon open: no other classes, meetings or deadlines on the calendar",
+    "10:00 PM light rain starts, about 0.1 in overnight"
   ],
   "heads_up": [
     "Overdue: Stats make up exam email (Dec 1) still isn't checked off",
-    "Overdue: Physics make up lab and its 3 to 5 page paper (Dec 1) not checked off",
-    "Macro is about 83.5%; a B+ (87) needs about 96 on the Dec 18 final",
-    "Stats is about 85.7%; B+ needs about 89 average on the Exam 2 retake and Exam 4"
+    "Macro is about 83.5%; a B+ needs about 96 on the Dec 18 final",
+    "Stats is about 85.7%; B+ needs about 89 average on Exam 2 retake and Exam 4",
+    "History is about 86.5% after Quiz 4; B+ needs about 89 on the Dec 14 final"
   ],
   "upcoming": [
-    "Sat Dec 5: Good surf at Stone Harbor, 3.3 ft offshore around 11 AM; Sun Fun",
-    "Mon Dec 7: Heavy rain (1.6 in) until about 1 PM, wind to 19 mph",
-    "Wed Dec 9: 3:00 PM Mr. Brandmeyer coffee chat (Zoom)",
+    "Sat Dec 5: Fun surf at Stone Harbor, 3.2 ft offshore around 7 AM",
+    "Mon Dec 7: Heavy rain (1.3 in) overnight until 7 AM, wind to 20 mph",
+    "Wed Dec 9: 3:00 PM Brandmeyer coffee chat overlaps your 2:30 PM study room",
     "Thu Dec 10: Stats Unit 10 Homework due",
     "Sat Dec 12: 8:30 AM Physics Final; 5:30 PM Stats Exam 2 Retake",
-    "Mon Dec 14: 8:00 AM History Final; Tue Dec 15: 11:30 AM Stats Final"
+    "Mon Dec 14: History Final 8 AM; Tue 15: Stats Final; Fri 18: Econ Final"
   ],
   "recommendations": [
-    "Send the Stats make up exam email before Physics at 11:30 AM; it's two days late",
-    "Write the make up lab paper tonight and check it off; don't carry it into finals",
-    "Start Stats Exam 2 retake review this weekend; Dec 12 also has the Physics final",
-    "History sits right at 87%; you need about 87 on Quiz 4 and the final to hold B+",
-    "Macro needs a near perfect final; start reviewing both midterms now, not after Dec 15"
+    "Send the Stats make up exam email before History; it's three days late",
+    "Spend this afternoon on Stats Exam 2 retake review; it's your weakest score",
+    "Macro is the biggest gap: block an hour a day reviewing both midterms from now on",
+    "Physics is about 94%, so give it light review only; put the time into Stats and Macro",
+    "Move the Dec 9 study room or the coffee chat so they don't collide at 3:00 PM"
   ],
   "activity": {
-    "pick": "Lift",
-    "title": "45 minute lift after Stats ends at 4:50 PM",
-    "why": "Classes run 11:30 to 4:50 and it's dark by 4:36, and Garmin shows nothing since Nov 15, so keep it moderate."
+    "pick": "Run",
+    "title": "Easy 3 mile run after History ends at 12:35 PM",
+    "why": "Dry, 58 degrees and a free afternoon, and Garmin shows no workouts since Nov 15, so ease back in."
   }
 }
