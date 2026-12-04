@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-03T21:31:46Z",
+ "updated": "2026-12-04T09:54:18Z",
  "events": [
-  {
-   "id": "obf56a81ac6",
-   "src": "outlook",
-   "title": "Problem Set 5",
-   "start": "2026-11-12",
-   "end": "2026-11-13",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Economics",
-   "feed": "outlook#9"
-  },
-  {
-   "id": "o2ee872ff1c",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-11-12T11:30-05:00",
-   "end": "2026-11-12T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "of778330e15",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-11-12T14:30-05:00",
-   "end": "2026-11-12T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "odec300f2f2",
-   "src": "outlook",
-   "title": "Business Statistics",
-   "start": "2026-11-12T16:00-05:00",
-   "end": "2026-11-12T16:50-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 303B",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "o54ebf15954",
    "src": "outlook",
@@ -785,9 +737,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 65,
+   "count": 61,
    "feeds": 12,
-   "at": "2026-12-03T21:31:47Z"
+   "at": "2026-12-04T09:54:20Z"
   },
   "brightspace": {
    "ok": false,
