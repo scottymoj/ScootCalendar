@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-05",
-  "written_at": "2026-12-05T11:35:48Z",
-  "headline": "One week to finals: start Stats retake prep today",
-  "summary": "Saturday with only a private appointment from 1:00 PM to 4:00 PM. Warm and dry after early rain, so get a run in this morning and put real study hours in tonight.",
+  "date": "2026-12-06",
+  "written_at": "2026-12-06T11:35:43Z",
+  "headline": "Open Sunday: big study day, Physics final and Stats retake Saturday",
+  "summary": "Nothing on the calendar today and it stays dry until about 10 PM. Use the free day for a run and a long study block, since finals start in 6 days.",
   "today": [
-    "Warm and dry, high 64, low 49; overnight rain ends by about 5 AM",
-    "Morning open: run, then study before your 1:00 PM appointment",
-    "1:00 PM Private appointment (until 4:00 PM)",
-    "Evening open: no classes or deadlines on the calendar"
+    "Cloudy, high 53, low 40; drizzle starts around 10 PM",
+    "Morning open: easy run, then start studying",
+    "Afternoon open: Stats retake and Macro review",
+    "Evening: Stats Unit 10 Homework so Thursday is off your plate",
+    "No classes, meetings, or deadlines on the calendar today"
   ],
   "heads_up": [
     "Overdue: Stats email to professor about the make up exam (Dec 1) not checked off",
     "Macro is about 83.5%; a B+ needs about 96 on the Dec 18 final",
     "Stats is about 85.7%; a B+ needs about 89 average on the Exam 2 retake and Exam 4",
-    "History is about 86.5%; a B+ needs about 89 on the Dec 14 final"
+    "Heavy rain tonight into Monday until about 6 AM, wind up to 22 mph"
   ],
   "upcoming": [
-    "Mon Dec 7: Heavy rain overnight until 7 AM (0.6 in), wind to 16 mph",
-    "Tue Dec 8: Good surf at Stone Harbor, 2 ft clean around 11 AM",
+    "Tue Dec 8: Good surf at Stone Harbor, about 2 ft and offshore around 1 PM",
     "Wed Dec 9: 3:00 PM Brandmeyer coffee chat overlaps your 2:30 PM study room",
     "Thu Dec 10: Stats Unit 10 Homework due",
     "Sat Dec 12: 8:30 AM Physics Final; 5:30 PM Stats Exam 2 Retake",
-    "Mon Dec 14: History Final 8 AM; Tue 15: Stats Final; Fri 18: Econ Final"
+    "Mon Dec 14: 8:00 AM History Final; Tue Dec 15: 11:30 AM Stats Final",
+    "Fri Dec 18: 11:30 AM Economics Final"
   ],
   "recommendations": [
-    "Send the Stats make up exam email today, or check it off if it's already done",
-    "Tonight: 2 hours of Stats Exam 2 retake review; it's 7 days out and you need about 89",
-    "Start Macro now: rework both midterms, since the final needs about a 96",
-    "Physics is about 94% and needs only about 63 on the final, so keep it to light review",
-    "Fix the Dec 9 clash: move the study room or the coffee chat before Wednesday"
+    "Send the Stats make up exam email this morning, or check it off if it's done",
+    "Put 3 hours into the Stats Exam 2 retake today; it's 6 days out and you need about 89",
+    "Spend 2 hours on Macro: rework both midterms, since the final needs about a 96",
+    "Finish Stats Unit 10 Homework tonight to free up the week for finals",
+    "Physics is about 94% and needs only about 63, so save it for Thursday and Friday"
   ],
   "activity": {
     "pick": "Run",
-    "title": "Easy 3 mile run this morning before 1:00 PM",
-    "why": "Dry and 64 degrees with a free morning, and Garmin shows no workouts logged since Nov 15."
+    "title": "Easy 3 mile run this morning",
+    "why": "Free day, dry and 53 degrees until 10 PM, and Garmin shows no workouts logged since Nov 15."
   }
 }
