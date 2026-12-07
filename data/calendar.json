@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:55:15Z",
+ "updated": "2026-12-07T21:44:03Z",
  "events": [
   {
    "id": "ob607317496",
@@ -662,11 +662,11 @@
    "feed": "outlook#10"
   },
   {
-   "id": "o9a9fd5558f",
+   "id": "oa8df16f097",
    "src": "outlook",
    "title": "History Final Exam",
-   "start": "2026-12-14T08:00-05:00",
-   "end": "2026-12-14T11:30-05:00",
+   "start": "2026-12-14T08:30-05:00",
+   "end": "2026-12-14T12:00-05:00",
    "allDay": false,
    "location": "",
    "notes": "",
@@ -715,7 +715,7 @@
    "ok": true,
    "count": 59,
    "feeds": 12,
-   "at": "2026-12-07T07:55:17Z"
+   "at": "2026-12-07T21:44:05Z"
   },
   "brightspace": {
    "ok": false,
