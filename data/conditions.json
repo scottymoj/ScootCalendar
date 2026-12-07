@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-06T20:13:43Z",
+ "updated": "2026-12-07T00:05:54Z",
  "places": {
   "villanova": {
    "name": "Villanova",
    "days": [
     {
      "date": "2026-12-06",
-     "hi": 56,
+     "hi": 57,
      "lo": 42,
-     "rain_pct": 86,
-     "rain_in": 0.098,
-     "code": 55,
-     "wind_max_mph": 17,
+     "rain_pct": 98,
+     "rain_in": 0.256,
+     "code": 63,
+     "wind_max_mph": 16,
      "rain_hours": [
       "22:00",
       "23:00"
@@ -22,8 +22,8 @@
      "hi": 62,
      "lo": 34,
      "rain_pct": 100,
-     "rain_in": 0.776,
-     "code": 65,
+     "rain_in": 0.354,
+     "code": 63,
      "wind_max_mph": 23,
      "rain_hours": [
       "00:00",
@@ -47,36 +47,36 @@
      "date": "2026-12-09",
      "hi": 49,
      "lo": 39,
-     "rain_pct": 3,
+     "rain_pct": 1,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 7,
+     "wind_max_mph": 8,
      "rain_hours": []
     },
     {
      "date": "2026-12-10",
-     "hi": 47,
-     "lo": 42,
-     "rain_pct": 41,
-     "rain_in": 0.0,
-     "code": 3,
+     "hi": 46,
+     "lo": 41,
+     "rain_pct": 34,
+     "rain_in": 0.024,
+     "code": 51,
      "wind_max_mph": 5,
      "rain_hours": []
     },
     {
      "date": "2026-12-11",
-     "hi": 47,
-     "lo": 39,
-     "rain_pct": 26,
-     "rain_in": 0.0,
-     "code": 3,
-     "wind_max_mph": 12,
+     "hi": 46,
+     "lo": 37,
+     "rain_pct": 46,
+     "rain_in": 0.012,
+     "code": 51,
+     "wind_max_mph": 16,
      "rain_hours": []
     },
     {
      "date": "2026-12-12",
-     "hi": 46,
-     "lo": 35,
+     "hi": 47,
+     "lo": 34,
      "rain_pct": 2,
      "rain_in": 0.0,
      "code": 1,
@@ -92,21 +92,21 @@
      "date": "2026-12-06",
      "hi": 52,
      "lo": 38,
-     "rain_pct": 75,
-     "rain_in": 0.083,
-     "code": 61,
-     "wind_max_mph": 16,
+     "rain_pct": 85,
+     "rain_in": 0.087,
+     "code": 55,
+     "wind_max_mph": 15,
      "rain_hours": [
       "23:00"
      ]
     },
     {
      "date": "2026-12-07",
-     "hi": 62,
+     "hi": 63,
      "lo": 35,
      "rain_pct": 100,
-     "rain_in": 0.547,
-     "code": 63,
+     "rain_in": 1.106,
+     "code": 65,
      "wind_max_mph": 21,
      "rain_hours": [
       "00:00",
@@ -131,39 +131,46 @@
      "date": "2026-12-09",
      "hi": 50,
      "lo": 38,
-     "rain_pct": 1,
+     "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 7,
+     "wind_max_mph": 8,
      "rain_hours": []
     },
     {
      "date": "2026-12-10",
-     "hi": 49,
+     "hi": 48,
      "lo": 40,
-     "rain_pct": 42,
-     "rain_in": 0.004,
-     "code": 51,
+     "rain_pct": 46,
+     "rain_in": 0.11,
+     "code": 53,
      "wind_max_mph": 6,
      "rain_hours": []
     },
     {
      "date": "2026-12-11",
-     "hi": 48,
-     "lo": 40,
-     "rain_pct": 40,
-     "rain_in": 0.0,
-     "code": 3,
-     "wind_max_mph": 10,
-     "rain_hours": []
+     "hi": 47,
+     "lo": 39,
+     "rain_pct": 50,
+     "rain_in": 0.024,
+     "code": 51,
+     "wind_max_mph": 14,
+     "rain_hours": [
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00"
+     ]
     },
     {
      "date": "2026-12-12",
      "hi": 47,
-     "lo": 36,
-     "rain_pct": 2,
+     "lo": 35,
+     "rain_pct": 4,
      "rain_in": 0.0,
-     "code": 1,
+     "code": 0,
      "wind_max_mph": 11,
      "rain_hours": []
     }
@@ -176,10 +183,10 @@
      "date": "2026-12-06",
      "hi": 60,
      "lo": 50,
-     "rain_pct": 45,
-     "rain_in": 0.016,
-     "code": 51,
-     "wind_max_mph": 21,
+     "rain_pct": 44,
+     "rain_in": 0.0,
+     "code": 3,
+     "wind_max_mph": 24,
      "rain_hours": []
     },
     {
@@ -187,15 +194,16 @@
      "hi": 66,
      "lo": 37,
      "rain_pct": 100,
-     "rain_in": 0.512,
+     "rain_in": 0.492,
      "code": 65,
-     "wind_max_mph": 31,
+     "wind_max_mph": 30,
      "rain_hours": [
       "00:00",
       "01:00",
       "02:00",
       "03:00",
-      "04:00"
+      "04:00",
+      "05:00"
      ]
     },
     {
@@ -212,7 +220,7 @@
      "date": "2026-12-09",
      "hi": 49,
      "lo": 42,
-     "rain_pct": 4,
+     "rain_pct": 2,
      "rain_in": 0.0,
      "code": 3,
      "wind_max_mph": 10,
@@ -221,31 +229,38 @@
     {
      "date": "2026-12-10",
      "hi": 48,
-     "lo": 44,
-     "rain_pct": 45,
-     "rain_in": 0.114,
-     "code": 53,
+     "lo": 43,
+     "rain_pct": 44,
+     "rain_in": 0.276,
+     "code": 61,
      "wind_max_mph": 9,
      "rain_hours": []
     },
     {
      "date": "2026-12-11",
-     "hi": 48,
-     "lo": 41,
-     "rain_pct": 36,
-     "rain_in": 0.039,
+     "hi": 47,
+     "lo": 40,
+     "rain_pct": 50,
+     "rain_in": 0.051,
      "code": 51,
-     "wind_max_mph": 18,
-     "rain_hours": []
+     "wind_max_mph": 24,
+     "rain_hours": [
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00"
+     ]
     },
     {
      "date": "2026-12-12",
-     "hi": 45,
-     "lo": 36,
-     "rain_pct": 6,
+     "hi": 47,
+     "lo": 38,
+     "rain_pct": 2,
      "rain_in": 0.0,
-     "code": 1,
-     "wind_max_mph": 18,
+     "code": 0,
+     "wind_max_mph": 21,
      "rain_hours": []
     }
    ]
@@ -260,12 +275,12 @@
      "score": 1,
      "label": "Poor",
      "hour": "07:00",
-     "ft": 2.9,
+     "ft": 2.4,
      "period_s": 5,
      "wind_mph": 15,
      "wind": "cross"
     },
-    "max_ft": 3.1,
+    "max_ft": 3.3,
     "sunrise": "07:03",
     "sunset": "16:36",
     "water_f": 53
@@ -273,15 +288,15 @@
    {
     "date": "2026-12-07",
     "best": {
-     "score": 1,
-     "label": "Too big",
-     "hour": "07:00",
-     "ft": 5.8,
+     "score": 3,
+     "label": "Fun",
+     "hour": "13:00",
+     "ft": 5.4,
      "period_s": 6,
-     "wind_mph": 16,
-     "wind": "cross"
+     "wind_mph": 21,
+     "wind": "offshore"
     },
-    "max_ft": 5.8,
+    "max_ft": 5.9,
     "sunrise": "07:04",
     "sunset": "16:36",
     "water_f": 54
@@ -289,15 +304,15 @@
    {
     "date": "2026-12-08",
     "best": {
-     "score": 3,
-     "label": "Fun",
+     "score": 4,
+     "label": "Good",
      "hour": "07:00",
-     "ft": 2.8,
+     "ft": 2.7,
      "period_s": 6,
      "wind_mph": 8,
      "wind": "offshore"
     },
-    "max_ft": 2.8,
+    "max_ft": 2.7,
     "sunrise": "07:05",
     "sunset": "16:36",
     "water_f": 53
@@ -308,12 +323,12 @@
      "score": 3,
      "label": "Fun",
      "hour": "07:00",
-     "ft": 2.0,
+     "ft": 2.1,
      "period_s": 5,
      "wind_mph": 9,
      "wind": "offshore"
     },
-    "max_ft": 2.0,
+    "max_ft": 2.1,
     "sunrise": "07:06",
     "sunset": "16:36",
     "water_f": 53
@@ -323,13 +338,13 @@
     "best": {
      "score": 2,
      "label": "Poor",
-     "hour": "07:00",
+     "hour": "08:00",
      "ft": 1.1,
-     "period_s": 6,
-     "wind_mph": 4,
-     "wind": "light"
+     "period_s": 8,
+     "wind_mph": 6,
+     "wind": "onshore"
     },
-    "max_ft": 1.6,
+    "max_ft": 1.2,
     "sunrise": "07:07",
     "sunset": "16:36",
     "water_f": 52
@@ -340,12 +355,12 @@
      "score": 3,
      "label": "Fun",
      "hour": "07:00",
-     "ft": 2.9,
+     "ft": 2.2,
      "period_s": 5,
-     "wind_mph": 7,
+     "wind_mph": 14,
      "wind": "offshore"
     },
-    "max_ft": 3.9,
+    "max_ft": 3.1,
     "sunrise": "07:07",
     "sunset": "16:36",
     "water_f": 52
@@ -353,12 +368,12 @@
    {
     "date": "2026-12-12",
     "best": {
-     "score": 3,
-     "label": "Fun",
-     "hour": "07:00",
-     "ft": 3.0,
-     "period_s": 5,
-     "wind_mph": 14,
+     "score": 4,
+     "label": "Good",
+     "hour": "13:00",
+     "ft": 2.4,
+     "period_s": 6,
+     "wind_mph": 10,
      "wind": "offshore"
     },
     "max_ft": 3.0,
