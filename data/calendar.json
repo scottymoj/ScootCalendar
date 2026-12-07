@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-07T00:05:55Z",
+ "updated": "2026-12-07T07:55:15Z",
  "events": [
-  {
-   "id": "o9d2f70d24c",
-   "src": "outlook",
-   "title": "Call Dad",
-   "start": "2026-11-15",
-   "end": "2026-11-16",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Coffee Chats",
-   "feed": "outlook#11"
-  },
   {
    "id": "ob607317496",
    "src": "outlook",
@@ -725,9 +713,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 60,
+   "count": 59,
    "feeds": 12,
-   "at": "2026-12-07T00:05:59Z"
+   "at": "2026-12-07T07:55:17Z"
   },
   "brightspace": {
    "ok": false,
