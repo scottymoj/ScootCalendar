@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-07T21:44:03Z",
+ "updated": "2026-12-08T07:34:01Z",
  "events": [
-  {
-   "id": "ob607317496",
-   "src": "outlook",
-   "title": "Unit 8 Homework",
-   "start": "2026-11-16",
-   "end": "2026-11-17",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
-  },
-  {
-   "id": "oe262dd3a31",
-   "src": "outlook",
-   "title": "World History",
-   "start": "2026-11-16T11:45-05:00",
-   "end": "2026-11-16T12:35-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 212",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oc5fa673530",
-   "src": "outlook",
-   "title": "Mr. Dowd Coffee Chat",
-   "start": "2026-11-16T16:00-05:00",
-   "end": "2026-11-16T17:00-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "https://alliancebernstein.zoom.us/j/95610452241?pwd=lWpko7XcvUduSiFSaWxDOycucHH3gC.1&from=addon\n\nmeeting ID: 956 1045 2241\nPasscode: 022886",
-   "cal": "Coffee Chats",
-   "feed": "outlook#11"
-  },
-  {
-   "id": "o574af2f5b0",
-   "src": "outlook",
-   "title": "Business Statitsics",
-   "start": "2026-11-16T16:45-05:00",
-   "end": "2026-11-16T18:00-05:00",
-   "allDay": false,
-   "location": "Mendel Hall 258",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "od2d7e55e4e",
    "src": "outlook",
@@ -713,9 +665,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 59,
+   "count": 55,
    "feeds": 12,
-   "at": "2026-12-07T21:44:05Z"
+   "at": "2026-12-08T07:34:04Z"
   },
   "brightspace": {
    "ok": false,
