@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-08",
-  "written_at": "2026-12-08T11:35:36Z",
-  "headline": "One class today; use the open day for Stats and Macro",
-  "summary": "Only World History at 11:45 AM, then the rest of the day is open. Clear and cold, high 46, so it is a good day to bank study hours before Saturday's Physics final and Stats retake.",
+  "date": "2026-12-09",
+  "written_at": "2026-12-09T11:35:53Z",
+  "headline": "Brandmeyer coffee chat at 3:00 PM; two exams Saturday",
+  "summary": "History at 11:45 AM, your study room from 2:30 PM with the Brandmeyer Zoom chat at 3:00 PM inside it, then Stats at 4:45 PM. Dry and cold, high 48.",
   "today": [
-    "Clear and cold all day: high 46, low 33, light wind, no rain",
-    "Morning: Stats Exam 2 retake prep, 2 hours",
+    "Overcast and dry all day: high 48, low 33, light wind",
     "11:45 AM World History, Tolentine Hall 212 (until 12:35 PM)",
-    "1:00 PM easy run, then Macro review in the afternoon",
-    "Evening: Stats Unit 10 Homework (due Thursday)"
+    "2:30 PM Study room booked, Maggitti Hall 326 (until 4:30 PM)",
+    "3:00 PM Mr. Brandmeyer coffee chat on Zoom (until 4:00 PM)",
+    "4:45 PM Business Statistics, Mendel Hall 258 (until 6:00 PM)"
   ],
   "heads_up": [
-    "Overdue: Stats email to professor about make up exam info (Dec 1) not checked off",
-    "Macro is about 72%; even 100 on the final tops out near 79, below your B+",
+    "Overdue: Stats email to professor about make-up exam info (Dec 1) not checked off",
+    "Macro is about 83.5% on graded work; a B+ (87) needs about 96 on the final",
     "Stats is about 85.7%; a B+ needs about 89 average on the Exam 2 retake and Exam 4",
     "History is about 86.5%; a B+ needs about 89 on the Dec 14 final"
   ],
   "upcoming": [
-    "Wed Dec 9: 3:00 PM Brandmeyer coffee chat overlaps your 2:30 PM study room",
-    "Thu Dec 10: Stats Unit 10 Homework due",
+    "Thu Dec 10: Stats Unit 10 Homework due (your app already shows a 100)",
     "Sat Dec 12: 8:30 AM Physics Final; 5:30 PM Stats Exam 2 Retake",
-    "Mon Dec 14: 8:30 AM History Final, heavy rain all day so leave early",
+    "Mon Dec 14: 8:30 AM History Final; heavy rain all day, leave early",
     "Tue Dec 15: 11:30 AM Business Statistics Final",
     "Fri Dec 18: 11:30 AM Economics Final"
   ],
   "recommendations": [
-    "Send the Stats make up exam email this morning, or check it off if it's done",
-    "Put 2 hours into the Stats Exam 2 retake today; you need about 89 on it",
-    "Spend 2 hours on Macro reworking both midterms; 90 on the final lands near 77",
-    "Finish Stats Unit 10 Homework tonight so Thursday stays clear for Physics",
-    "Decide today whether to move the Wed study room or the 3:00 PM coffee chat"
+    "Send the Stats make-up exam email this morning, or check it off if it's done",
+    "Take the 3:00 PM Zoom from your study room, then use the rest for Stats retake prep",
+    "Tonight, 2 hours on Macro: rework both midterms, since you need about 96 on the final",
+    "Physics is safe at about 94%; 62 on the final holds a B+, so review Thu and Fri only",
+    "Check off Unit 10 Homework if it's submitted so it stops showing as due"
   ],
   "activity": {
-    "pick": "Run",
-    "title": "Easy 3 mile run around 1:00 PM",
-    "why": "Your only class ends at 12:35 PM, it's dry and 46 degrees, and Garmin shows no runs logged since Nov 15."
+    "pick": "Lift",
+    "title": "45 minute lift between 12:45 and 2:00 PM",
+    "why": "Your free window is short before the study room, and yesterday's plan was a run, so switch it up."
   }
 }
