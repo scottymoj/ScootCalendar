@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-09T18:49:43Z",
+ "updated": "2026-12-10T08:12:22Z",
  "events": [
-  {
-   "id": "of53c55680e",
-   "src": "outlook",
-   "title": "World History",
-   "start": "2026-11-18T11:45-05:00",
-   "end": "2026-11-18T12:35-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 212",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o2666b8c543",
-   "src": "outlook",
-   "title": "Business Statitsics",
-   "start": "2026-11-18T16:45-05:00",
-   "end": "2026-11-18T18:00-05:00",
-   "allDay": false,
-   "location": "Mendel Hall 258",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oe8be7e919d",
-   "src": "outlook",
-   "title": "Private Appointment",
-   "start": "2026-11-18T21:30-05:00",
-   "end": "2026-11-19T00:00-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "obc204e02ac",
    "src": "outlook",
@@ -494,16 +458,16 @@
    "feed": "outlook#2"
   },
   {
-   "id": "o9abde6b678",
+   "id": "ob5f5812fa8",
    "src": "outlook",
-   "title": "Unit 10 Homework",
+   "title": "Email Mr. Brandmeyer",
    "start": "2026-12-10",
    "end": "2026-12-11",
    "allDay": true,
    "location": "",
    "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
+   "cal": "Coffee Chats",
+   "feed": "outlook#11"
   },
   {
    "id": "o8a75cd95b5",
@@ -540,6 +504,18 @@
    "notes": "",
    "cal": "Calendar",
    "feed": "outlook#2"
+  },
+  {
+   "id": "oc0980e099d",
+   "src": "outlook",
+   "title": "Unit 10 Homework",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "allDay": true,
+   "location": "",
+   "notes": "",
+   "cal": "Statistics",
+   "feed": "outlook#10"
   },
   {
    "id": "o0d01335230",
@@ -617,9 +593,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 51,
+   "count": 49,
    "feeds": 12,
-   "at": "2026-12-09T18:49:45Z"
+   "at": "2026-12-10T08:12:25Z"
   },
   "brightspace": {
    "ok": false,
