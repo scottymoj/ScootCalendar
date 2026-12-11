@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-11T01:55:59Z",
+ "updated": "2026-12-11T17:58:56Z",
  "events": [
-  {
-   "id": "obc204e02ac",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-11-19T11:30-05:00",
-   "end": "2026-11-19T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o83b3081f44",
-   "src": "outlook",
-   "title": "Quiz 10",
-   "start": "2026-11-19T11:30-05:00",
-   "end": "2026-11-19T12:45-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "Physics",
-   "feed": "outlook#6"
-  },
-  {
-   "id": "oaee3bc697c",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-11-19T14:30-05:00",
-   "end": "2026-11-19T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "ob41c0fd294",
-   "src": "outlook",
-   "title": "Exam 2",
-   "start": "2026-11-19T14:30-05:00",
-   "end": "2026-11-19T15:45-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "Economics",
-   "feed": "outlook#9"
-  },
-  {
-   "id": "o62b6ed50c7",
-   "src": "outlook",
-   "title": "Business Statistics",
-   "start": "2026-11-19T16:00-05:00",
-   "end": "2026-11-19T16:50-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 303B",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o4da56bc00a",
-   "src": "outlook",
-   "title": "Exam 3",
-   "start": "2026-11-19T16:00-05:00",
-   "end": "2026-11-19T16:50-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
-  },
   {
    "id": "o1fd916f911",
    "src": "outlook",
@@ -593,9 +521,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 49,
+   "count": 43,
    "feeds": 12,
-   "at": "2026-12-11T01:56:01Z"
+   "at": "2026-12-11T17:58:59Z"
   },
   "brightspace": {
    "ok": false,
