@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-11T17:58:56Z",
+ "updated": "2026-12-12T09:23:57Z",
  "events": [
-  {
-   "id": "o1fd916f911",
-   "src": "outlook",
-   "title": "Send Emails",
-   "start": "2026-11-20",
-   "end": "2026-11-21",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Coffee Chats",
-   "feed": "outlook#11"
-  },
-  {
-   "id": "o64961a4343",
-   "src": "outlook",
-   "title": "World History",
-   "start": "2026-11-20T11:45-05:00",
-   "end": "2026-11-20T12:35-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 212",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oc14b1e3ee4",
-   "src": "outlook",
-   "title": "Quiz 5",
-   "start": "2026-11-20T11:45-05:00",
-   "end": "2026-11-20T12:35-05:00",
-   "allDay": false,
-   "location": "",
-   "notes": "",
-   "cal": "History",
-   "feed": "outlook#5"
-  },
   {
    "id": "of88b898ed5",
    "src": "outlook",
@@ -521,9 +485,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 43,
+   "count": 40,
    "feeds": 12,
-   "at": "2026-12-11T17:58:59Z"
+   "at": "2026-12-12T09:24:01Z"
   },
   "brightspace": {
    "ok": false,
