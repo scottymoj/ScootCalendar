@@ -1,38 +1,35 @@
 {
-  "date": "2026-12-11",
-  "written_at": "2026-12-11T11:35:54Z",
-  "headline": "Physics final tomorrow 8:30 AM; Stats retake same evening",
-  "summary": "No classes on the calendar today, so it is a full prep day. Finals run Saturday through next Friday, with Economics the grade most at risk.",
+  "date": "2026-12-12",
+  "written_at": "2026-12-12T11:35:48Z",
+  "headline": "Physics final 8:30 AM, Stats Exam 2 retake 5:30 PM",
+  "summary": "Two exams today with a free afternoon between them. Use the gap to reset, then do a focused Stats review before the evening retake.",
   "today": [
-    "No classes on the calendar today",
-    "Due tonight: Stats Unit 10 Homework (your grade sheet already shows 100)",
-    "Weather: 45°F, light drizzle possible, wind up to 13 mph",
-    "Main job: Physics final prep, plus a Stats Exam 2 review block"
+    "8:30 AM to 11:00 AM: Physics Final Exam",
+    "11:00 AM to 5:30 PM: open, use it for food, a run and Stats review",
+    "5:30 PM to 6:40 PM: Stats Exam 2 Retake",
+    "Weather: cloudy and dry, 33 to 46°F, wind up to 11 mph"
   ],
   "heads_up": [
-    "Tomorrow: Physics Final 8:30 AM, then Stats Exam 2 Retake 5:30 PM",
-    "Economics is at 83.5%, below your B+ target; final is 25% on Dec 18",
-    "\"Email Mr. Brandmeyer\" from Dec 10 is still not checked off",
-    "Mon Dec 14: about 1.7 in of rain from 8 AM on, right at your History final"
+    "Mon Dec 14: History final 8:30 AM with rain from 8 AM, wind to 22 mph. Leave early",
+    "Economics is at 83.5%, below your B+ target; the final is worth 25%",
+    "Not checked off: Unit 10 HW (Dec 11), Email Mr. Brandmeyer, Email Professor (Dec 1)"
   ],
   "upcoming": [
-    "Sat Dec 12: Physics Final Exam, 8:30 AM",
-    "Sat Dec 12: Stats Exam 2 Retake, 5:30 PM",
     "Mon Dec 14: History Final Exam, 8:30 AM",
     "Tue Dec 15: Business Statistics Final Exam, 11:30 AM",
     "Fri Dec 18: Economics Final Exam, 11:30 AM",
-    "Wed Dec 16: Stone Harbor rated Great, but 4.5 ft and 51°F water"
+    "Wed Dec 16 and Thu Dec 17: Stone Harbor rated Good then Great, 51°F water"
   ],
   "recommendations": [
-    "Morning: timed Physics practice final. You're at 94%, so focus on Test 1 topics (87)",
-    "Afternoon: 2 hours on Stats Exam 2 material. That 20% slot is blank until the retake",
-    "Confirm Unit 10 HW is submitted, check it off, and send the Brandmeyer follow-up",
-    "Econ needs about 97 on the final to reach 87%. Rework Midterm 2 (70.6) from Dec 16 on",
-    "Plan: Sun History, Mon night Stats, Wed and Thu Econ. Lights out by 11 PM tonight"
+    "Before 8:30: quick formula review only. You're at 94% in Physics, so stay calm",
+    "After the run: 2 to 3 hours on Exam 2 material. That 20% slot is blank until tonight",
+    "Tonight and Sunday: History prep. You need about 89 on the final to reach 87%",
+    "Econ needs about 96 on the final for 87%. Start reworking Midterm 2 (70.6) Sunday",
+    "Check off Unit 10 HW if submitted and send the Brandmeyer email today"
   ],
   "activity": {
     "pick": "Run",
-    "title": "Easy 3-mile run around midday",
-    "why": "Dry and 45°F, no Garmin workouts logged since Nov 15, and a short easy run clears your head before tomorrow's final."
+    "title": "Easy 3-mile run around 12:30 PM",
+    "why": "Dry, cool afternoon between exams; an easy run clears your head without draining you for 5:30."
   }
 }
