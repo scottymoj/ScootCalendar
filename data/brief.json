@@ -1,35 +1,36 @@
 {
-  "date": "2026-12-13",
-  "written_at": "2026-12-13T11:36:01Z",
-  "headline": "History final tomorrow 8:30 AM: make today a study day",
-  "summary": "Nothing on the calendar today after two exams yesterday. Use the open Sunday for History first, then get a head start on Stats for Tuesday.",
+  "date": "2026-12-14",
+  "written_at": "2026-12-14T11:35:59Z",
+  "headline": "History final at 8:30 AM, then switch to Stats for tomorrow",
+  "summary": "History final this morning while it's still dry, then rain from 1 PM to 9 PM. Use the afternoon and evening for Stats prep ahead of tomorrow's 11:30 AM final.",
   "today": [
-    "No classes, exams or meetings on the calendar today",
-    "Weather: cloudy and dry, 34 to 52°F, wind up to 11 mph",
-    "Tonight: wrap History review and get to bed early for the 8:30 AM final"
+    "8:30 AM to 12:00 PM History Final Exam",
+    "Morning dry, rain 1 PM to 9 PM, 62°F, wind up to 22 mph",
+    "Sometime today: schedule your Health Center appointment",
+    "Afternoon and evening: Stats final prep, then bed early"
   ],
   "heads_up": [
-    "Mon Dec 14: rain all day from 8 AM, wind to 22 mph. Leave early for the History final",
-    "Econ is at 72.3% on graded work. B+ needs about 96 on the final (25%)",
+    "Econ is at 72.3%. B+ is out of reach: even 100 on the final gives 79.3%. 91 gets a C+",
     "Stats is at 85.7% with Exam 2 not scored yet. B+ needs about 89 on Exam 2 and the final",
+    "Tue Dec 15: rain from 9 AM all day. Bring a rain jacket to the Stats final",
     "Not checked off: Email Mr. Brandmeyer (Dec 10), Unit 10 HW (Dec 11), Email Professor (Dec 1)"
   ],
   "upcoming": [
-    "Mon Dec 14: History Final Exam, 8:30 AM",
-    "Tue Dec 15: Business Statistics Final Exam, 11:30 AM, rain from 2 PM",
-    "Thu Dec 17: Stone Harbor rated Great, 3.5 ft, light wind, 51°F water",
-    "Fri Dec 18: Economics Final Exam, 11:30 AM"
+    "Tue Dec 15: Business Statistics Final Exam, 11:30 AM",
+    "Thu Dec 17: Stone Harbor rated Great, 3.1 ft, light wind, 51°F water",
+    "Fri Dec 18: Economics Final Exam, 11:30 AM",
+    "Sat Dec 19: Stone Harbor rated Great, 3.6 ft, offshore wind, 50°F water"
   ],
   "recommendations": [
-    "History first: 4 to 5 hours today. You're at 86.5% and need about 89 on the final for B+",
-    "Tonight: 1 hour on Stats so Monday afternoon isn't a cold start for Tuesday's final",
-    "Econ is the biggest risk. Start Monday after History, focus on Midterm 2 material (70.6)",
-    "Send the Brandmeyer email today; it's 3 days past",
-    "Check off Unit 10 HW (already scored 100) and the make-up exam email if done"
+    "History final: get there early. You're at 86.5% and need about 89 for a B+",
+    "After the final: 4 hours on Stats, start with Exam 3 material (you scored 72)",
+    "Wed and Thu go to Econ. Start with Midterm 2 topics (70.6), then practice problems",
+    "Call the Health Center today to book that appointment",
+    "Send the Brandmeyer email today, it's 4 days past. Check off Unit 10 HW if it's in"
   ],
   "activity": {
-    "pick": "Run",
-    "title": "Easy 3-mile run early afternoon",
-    "why": "Today is dry and 52°F while tomorrow is rain all day, and a short run breaks up a long study day."
+    "pick": "Lift",
+    "title": "45-minute lift after the History final",
+    "why": "Rain and 22 mph wind all afternoon make indoors the call, and a short session clears your head before Stats prep."
   }
 }
