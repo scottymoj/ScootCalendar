@@ -1,36 +1,38 @@
 {
-  "date": "2026-12-14",
-  "written_at": "2026-12-14T11:35:59Z",
-  "headline": "History final at 8:30 AM, then switch to Stats for tomorrow",
-  "summary": "History final this morning while it's still dry, then rain from 1 PM to 9 PM. Use the afternoon and evening for Stats prep ahead of tomorrow's 11:30 AM final.",
+  "date": "2026-12-15",
+  "written_at": "2026-12-15T11:35:41Z",
+  "headline": "Stats final at 11:30 AM. Bring a rain jacket",
+  "summary": "Business Statistics final from 11:30 AM to 2:00 PM, with rain right as you walk over. After that, the next three days belong to Econ before Friday's final.",
   "today": [
-    "8:30 AM to 12:00 PM History Final Exam",
-    "Morning dry, rain 1 PM to 9 PM, 62°F, wind up to 22 mph",
-    "Sometime today: schedule your Health Center appointment",
-    "Afternoon and evening: Stats final prep, then bed early"
+    "Morning: light Stats review only, formulas and Exam 3 topics",
+    "11:00 AM to 1:00 PM: rain, so leave early for the final",
+    "11:30 AM to 2:00 PM Business Statistics Final Exam",
+    "2:00 PM to 5:00 PM: dry window, good time to get outside",
+    "5:00 PM to 11:00 PM: heavy rain, 2.5 inches total today",
+    "Evening: start Econ final prep"
   ],
   "heads_up": [
-    "Econ is at 72.3%. B+ is out of reach: even 100 on the final gives 79.3%. 91 gets a C+",
-    "Stats is at 85.7% with Exam 2 not scored yet. B+ needs about 89 on Exam 2 and the final",
-    "Tue Dec 15: rain from 9 AM all day. Bring a rain jacket to the Stats final",
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), Unit 10 HW (Dec 11), Email Professor (Dec 1)"
+    "Econ is at 83.5% on entered weights. B+ needs about 96 on the final, a B needs 82",
+    "Not checked off: Schedule Health Center appointment (was due yesterday)",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), Email Professor re make-up (Dec 1)",
+    "Unit 10 HW shows 100 in your grades but isn't checked off on the calendar"
   ],
   "upcoming": [
-    "Tue Dec 15: Business Statistics Final Exam, 11:30 AM",
-    "Thu Dec 17: Stone Harbor rated Great, 3.1 ft, light wind, 51°F water",
-    "Fri Dec 18: Economics Final Exam, 11:30 AM",
-    "Sat Dec 19: Stone Harbor rated Great, 3.6 ft, offshore wind, 50°F water"
+    "Wed Dec 16: 48°F, some light rain possible, wind up to 15 mph",
+    "Fri Dec 18: Economics Final Exam, 11:30 AM to 2:00 PM",
+    "Sat Dec 19: Stone Harbor rated Great, 2.8 ft, offshore wind, 50°F water",
+    "Sun Dec 20: Stone Harbor rated Great, 2.7 ft, light wind, 50°F water"
   ],
   "recommendations": [
-    "History final: get there early. You're at 86.5% and need about 89 for a B+",
-    "After the final: 4 hours on Stats, start with Exam 3 material (you scored 72)",
-    "Wed and Thu go to Econ. Start with Midterm 2 topics (70.6), then practice problems",
-    "Call the Health Center today to book that appointment",
-    "Send the Brandmeyer email today, it's 4 days past. Check off Unit 10 HW if it's in"
+    "Stats final: Exam 2 and this final are your last two scores. About 89 on each gets a B+",
+    "Tonight: 2 hours on Econ, start with Midterm 2 topics (you scored 70.6)",
+    "Wed and Thu: full Econ days. Practice problems first, then Midterm 1 review",
+    "Call the Health Center today. It was due yesterday and takes five minutes",
+    "Send the Brandmeyer email today, it's 5 days late. Check off Unit 10 HW"
   ],
   "activity": {
-    "pick": "Lift",
-    "title": "45-minute lift after the History final",
-    "why": "Rain and 22 mph wind all afternoon make indoors the call, and a short session clears your head before Stats prep."
+    "pick": "Run",
+    "title": "Easy 3-mile run after the Stats final, before 5 PM",
+    "why": "2 to 5 PM is the only dry stretch today, and an easy run resets you before Econ prep."
   }
 }
