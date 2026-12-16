@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-15T16:59:23Z",
+ "updated": "2026-12-16T07:58:41Z",
  "events": [
-  {
-   "id": "oa924cd8ea1",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-11-24T11:30-05:00",
-   "end": "2026-11-24T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o980d004de3",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-11-24T14:30-05:00",
-   "end": "2026-11-24T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "o5bbd243a27",
    "src": "outlook",
@@ -485,9 +461,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 40,
+   "count": 38,
    "feeds": 12,
-   "at": "2026-12-15T16:59:24Z"
+   "at": "2026-12-16T07:58:46Z"
   },
   "brightspace": {
    "ok": false,
