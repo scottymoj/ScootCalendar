@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-18T08:05:48Z",
- "ok": true,
- "errors": [],
+ "updated": "2026-12-18T14:57:01Z",
+ "ok": false,
+ "errors": [
+  "token: HTTPError 500"
+ ],
  "activities": [
   {
    "id": 25121220510,
