@@ -1,39 +1,37 @@
 {
-  "date": "2026-12-17",
-  "written_at": "2026-12-17T11:35:38Z",
-  "headline": "Last prep day. Econ final is tomorrow at 11:30 AM",
-  "summary": "Nothing on the calendar today, so it's all Econ before tomorrow's final. Cloudy, dry and cold, high 41°F, so fit in a short run and get to bed early.",
+  "date": "2026-12-18",
+  "written_at": "2026-12-18T11:36:34Z",
+  "headline": "Econ final today at 11:30 AM. Last exam of the semester",
+  "summary": "One thing on the calendar: the Economics final from 11:30 AM to 2:00 PM. Dry and cloudy, high 44°F, and after 2 PM you're done for the semester.",
   "today": [
-    "No classes, meetings or deadlines on the calendar today",
-    "Weather: cloudy and dry, high 41°F, low 32°F, wind up to 11 mph",
-    "Morning: Midterm 1 topics, then your Midterm 2 weak spots (70.6)",
-    "Midday: short easy run as a study break",
-    "Afternoon: full timed practice exam, then review every miss",
-    "Evening: light review only, lights out early"
+    "Morning: light review only, eat a real breakfast",
+    "11:30 AM to 2:00 PM: Economics Final Exam",
+    "After 2:00 PM: easy run, then clear the two overdue emails",
+    "Weather: cloudy and dry, high 44°F, low 32°F, wind up to 10 mph"
   ],
   "heads_up": [
-    "Econ sits at 83.5% on graded work. B+ needs about 96 on the final, a B about 82",
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), now a week late",
+    "Econ is 83.5% on graded work. A B+ needs about 96 on the final, a B about 82",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 8 days late",
     "Not checked off: Email Professor re make-up exam info (Dec 1)",
     "Unit 10 HW and Schedule Health Center still unchecked; both look done"
   ],
   "upcoming": [
-    "Fri Dec 18: Economics Final Exam, 11:30 AM to 2:00 PM",
-    "Sat Dec 19: Stone Harbor rated Great, 3.2 ft at 7 AM, offshore wind, 50°F water",
-    "Sun Dec 20: Stone Harbor rated Great, 2.5 ft at 7 AM, offshore wind",
-    "Mon Dec 21: Stone Harbor rated Good, 2.4 ft at 7 AM",
-    "Wed Dec 23: rain at Villanova from 2 PM into the night"
+    "Sat Dec 19: Stone Harbor rated Great, 2.8 ft at 7 AM, light wind, 50°F water",
+    "Sun Dec 20: Stone Harbor rated Great, 2.4 ft at 7 AM, offshore wind",
+    "Mon Dec 21: Stone Harbor rated Good, 2.3 ft at 7 AM, offshore wind",
+    "Wed Dec 23: rain at Villanova from 2 PM into the night",
+    "Thu Dec 24: rain all day at Villanova, wind up to 22 mph"
   ],
   "recommendations": [
-    "Do one full timed practice exam this afternoon. It's the best use of your last day",
-    "Spend the morning on Midterm 2 material. It's your weakest score and the gap to a B+",
-    "Send the Brandmeyer email before you start studying. 10 minutes, it's overdue",
-    "Stop studying by 10 PM and get 8 hours. The final is at 11:30 AM tomorrow",
-    "After the final, plan a Stone Harbor trip. Sat and Sun are both rated Great"
+    "Skim your Midterm 2 mistakes this morning, then stop. No cramming before 11:30",
+    "Get to the exam room early and pace yourself; you have two and a half hours",
+    "Send the Brandmeyer email this afternoon. It's 8 days overdue and takes 10 minutes",
+    "Check off Unit 10 HW and the Health Center item in the app so they stop showing",
+    "Plan a Stone Harbor trip for Sat or Sun. Both are rated Great at fun 2 to 3 ft"
   ],
   "activity": {
     "pick": "Run",
-    "title": "Easy 3-mile run around midday, between study blocks",
-    "why": "Dry, calm and no classes, and a short easy effort clears your head without tiring you before the final."
+    "title": "Easy 3-mile run after the exam, around 2:30 PM",
+    "why": "Dry with light wind, your watch shows no runs since mid November, and an easy run is a good way to shake off a long exam."
   }
 }
