@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-20T00:47:14Z",
+ "updated": "2026-12-20T06:06:31Z",
  "events": [
-  {
-   "id": "o5bbd243a27",
-   "src": "outlook",
-   "title": "Mr. Artiglere Coffee Chat",
-   "start": "2026-11-28T09:45-05:00",
-   "end": "2026-11-28T10:45-05:00",
-   "allDay": false,
-   "location": "Dunkin' Hickory Tree",
-   "notes": "",
-   "cal": "Coffee Chats",
-   "feed": "outlook#11"
-  },
   {
    "id": "o5f40fa0cb3",
    "src": "outlook",
@@ -461,9 +449,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 38,
+   "count": 37,
    "feeds": 12,
-   "at": "2026-12-20T00:47:17Z"
+   "at": "2026-12-20T06:06:34Z"
   },
   "brightspace": {
    "ok": false,
