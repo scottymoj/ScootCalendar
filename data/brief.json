@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-20",
-  "written_at": "2026-12-20T11:35:45Z",
-  "headline": "Free Sunday. Send the Brandmeyer email, now 10 days late",
-  "summary": "Nothing on the calendar today and no classes until next semester. Cloudy and dry at Villanova, high 44°F, low 30°F, wind up to 11 mph.",
+  "date": "2026-12-21",
+  "written_at": "2026-12-21T11:40:00Z",
+  "headline": "Open day. Send the Brandmeyer email, now 11 days late",
+  "summary": "Nothing on the calendar today and no classes until next semester. Cloudy and dry at Villanova, high 47°F, low 33°F, wind up to 14 mph.",
   "today": [
     "No events or deadlines on the calendar today",
-    "Weather: cloudy and dry, high 44°F, low 30°F, wind up to 11 mph",
+    "Weather: cloudy and dry, high 47°F, low 33°F, wind up to 14 mph",
     "Morning: send the Brandmeyer email and clear old unchecked items",
     "Midday: easy run while it's warmest"
   ],
   "heads_up": [
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 10 days late",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 11 days late",
     "Not checked off: Email Professor re make-up exam info (Dec 1)",
     "Unit 10 HW (Dec 11) and Schedule Health Center (Dec 14) still unchecked",
-    "Econ was 83.5% before the final. B+ needed about 96 on it"
+    "Econ was 72.3% before the final, so B+ was out of reach on those scores"
   ],
   "upcoming": [
-    "Mon Dec 21: Stone Harbor rated Good, 3.1 ft at 2 PM, offshore wind",
-    "Tue Dec 22: Stone Harbor rated Fun, 1.7 ft at 7 AM, light wind",
-    "Wed Dec 23: rain at Villanova from 2 PM into the night",
-    "Thu Dec 24: heavy rain all day, about 2.1 in, wind up to 26 mph",
-    "Fri Dec 25: light snow overnight, then dry, high 43°F",
-    "Sat Dec 26: Stone Harbor rated Great, 3.0 ft at 7 AM, offshore, 49°F water"
+    "Tue Dec 22: Stone Harbor rated Fun, 1.9 ft at 7 AM, light wind",
+    "Wed Dec 23: rain at Villanova from 8 PM to midnight",
+    "Thu Dec 24: heavy rain all day, about 3.2 in, wind up to 27 mph",
+    "Fri Dec 25: wet snow until about 8 AM, then dry, high 48°F",
+    "Sat Dec 26: Stone Harbor rated Good, but 4.1 ft with cross wind",
+    "Sun Dec 27: Stone Harbor rated Great, 2.3 ft at 7 AM, light wind, 48°F water"
   ],
   "recommendations": [
-    "Send the Brandmeyer email this morning. It's 10 days late and takes 10 minutes",
-    "Check off Unit 10 HW, Health Center and the make-up exam email if they're done",
-    "Enter final scores as they post, plus Stats Exam 2 retake and Exam 4",
-    "Best surf for your level: Tue 7 AM at 1.7 ft, or Sat 7 AM if 3 ft feels okay",
-    "Do errands or travel before Wed afternoon; Thu is a full day of heavy rain"
+    "Send the Brandmeyer email this morning. It's 11 days late and takes 10 minutes",
+    "Check off Unit 10 HW (you logged 100), Health Center and the make-up exam email",
+    "Enter final exam scores as they post, plus Stats Exam 2 retake and Exam 4",
+    "Sun 7 AM at Stone Harbor is your best surf: 2.3 ft, light wind. Bring a thick suit",
+    "Do errands or travel before Wed night; Thu is a full day of heavy rain and wind"
   ],
   "activity": {
     "pick": "Run",
     "title": "Easy 3-mile run around noon",
-    "why": "Dry with light wind, a free day, and your watch shows no logged runs since Nov 15."
+    "why": "Dry and mild with a free schedule, and your watch shows no logged runs since Nov 15."
   }
 }
