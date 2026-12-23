@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-23T03:36:05Z",
+ "updated": "2026-12-23T10:51:33Z",
  "events": [
-  {
-   "id": "o3d54df7360",
-   "src": "outlook",
-   "title": "Make up Lab",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "allDay": true,
-   "location": "Mendel Hall 4th Floor Observatory",
-   "notes": "8:00 PM to 10:00 PM\n\nObserve at least 3 objects\n\n3–5-page paper, double-spaced, on the observed objects",
-   "cal": "Physics",
-   "feed": "outlook#6"
-  },
-  {
-   "id": "o855941f79c",
-   "src": "outlook",
-   "title": "Email Professor for Make-up Exam information",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
-  },
-  {
-   "id": "oe4e5b25ee0",
-   "src": "outlook",
-   "title": "Submit Stats HW",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
-  },
-  {
-   "id": "o0d0b4e6cc7",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-12-01T11:30-05:00",
-   "end": "2026-12-01T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oeafd8714dd",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-12-01T14:30-05:00",
-   "end": "2026-12-01T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "of152e5a6ac",
    "src": "outlook",
@@ -413,9 +353,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 34,
+   "count": 29,
    "feeds": 12,
-   "at": "2026-12-23T03:36:08Z"
+   "at": "2026-12-23T10:51:35Z"
   },
   "brightspace": {
    "ok": false,
