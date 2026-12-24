@@ -1,29 +1,17 @@
 {
- "updated": "2026-12-24T03:09:13Z",
+ "updated": "2026-12-24T10:52:12Z",
  "places": {
   "villanova": {
    "name": "Villanova",
    "days": [
     {
-     "date": "2026-12-23",
-     "hi": 62,
-     "lo": 36,
-     "rain_pct": 59,
-     "rain_in": 0.028,
-     "code": 53,
-     "wind_max_mph": 18,
-     "rain_hours": [
-      "23:00"
-     ]
-    },
-    {
      "date": "2026-12-24",
      "hi": 66,
-     "lo": 43,
+     "lo": 45,
      "rain_pct": 100,
-     "rain_in": 2.429,
+     "rain_in": 4.055,
      "code": 65,
-     "wind_max_mph": 25,
+     "wind_max_mph": 22,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -41,7 +29,6 @@
       "13:00",
       "14:00",
       "15:00",
-      "16:00",
       "19:00",
       "20:00",
       "21:00",
@@ -51,39 +38,108 @@
     },
     {
      "date": "2026-12-25",
-     "hi": 43,
+     "hi": 45,
      "lo": 31,
      "rain_pct": 96,
-     "rain_in": 0.594,
+     "rain_in": 0.327,
      "code": 75,
-     "wind_max_mph": 16,
+     "wind_max_mph": 17,
      "rain_hours": [
       "00:00",
       "01:00",
       "02:00",
       "03:00",
-      "04:00"
+      "04:00",
+      "05:00"
      ]
     },
     {
      "date": "2026-12-26",
-     "hi": 45,
-     "lo": 31,
+     "hi": 46,
+     "lo": 32,
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 11,
+     "wind_max_mph": 10,
      "rain_hours": []
     },
     {
      "date": "2026-12-27",
-     "hi": 46,
-     "lo": 36,
-     "rain_pct": 50,
-     "rain_in": 0.941,
-     "code": 63,
-     "wind_max_mph": 17,
+     "hi": 43,
+     "lo": 34,
+     "rain_pct": 38,
+     "rain_in": 0.713,
+     "code": 73,
+     "wind_max_mph": 15,
+     "rain_hours": []
+    },
+    {
+     "date": "2026-12-28",
+     "hi": 39,
+     "lo": 32,
+     "rain_pct": 56,
+     "rain_in": 2.303,
+     "code": 75,
+     "wind_max_mph": 25,
      "rain_hours": [
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 37,
+     "lo": 29,
+     "rain_pct": 12,
+     "rain_in": 0.0,
+     "code": 3,
+     "wind_max_mph": 13,
+     "rain_hours": []
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 34,
+     "lo": 28,
+     "rain_pct": 6,
+     "rain_in": 0.0,
+     "code": 3,
+     "wind_max_mph": 13,
+     "rain_hours": []
+    }
+   ]
+  },
+  "chatham": {
+   "name": "Chatham",
+   "days": [
+    {
+     "date": "2026-12-24",
+     "hi": 66,
+     "lo": 51,
+     "rain_pct": 100,
+     "rain_in": 3.657,
+     "code": 65,
+     "wind_max_mph": 23,
+     "rain_hours": [
+      "01:00",
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00",
+      "08:00",
+      "09:00",
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
       "20:00",
       "21:00",
       "22:00",
@@ -91,13 +147,13 @@
      ]
     },
     {
-     "date": "2026-12-28",
-     "hi": 42,
+     "date": "2026-12-25",
+     "hi": 51,
      "lo": 32,
-     "rain_pct": 64,
-     "rain_in": 1.791,
-     "code": 63,
-     "wind_max_mph": 27,
+     "rain_pct": 100,
+     "rain_in": 0.382,
+     "code": 75,
+     "wind_max_mph": 16,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -110,110 +166,33 @@
      ]
     },
     {
-     "date": "2026-12-29",
-     "hi": 38,
-     "lo": 30,
-     "rain_pct": 10,
-     "rain_in": 0.0,
-     "code": 3,
-     "wind_max_mph": 14,
-     "rain_hours": []
-    }
-   ]
-  },
-  "chatham": {
-   "name": "Chatham",
-   "days": [
-    {
-     "date": "2026-12-23",
-     "hi": 62,
-     "lo": 33,
-     "rain_pct": 21,
-     "rain_in": 0.11,
-     "code": 61,
-     "wind_max_mph": 15,
-     "rain_hours": []
-    },
-    {
-     "date": "2026-12-24",
-     "hi": 64,
-     "lo": 48,
-     "rain_pct": 100,
-     "rain_in": 2.811,
-     "code": 65,
-     "wind_max_mph": 21,
-     "rain_hours": [
-      "01:00",
-      "02:00",
-      "03:00",
-      "04:00",
-      "05:00",
-      "06:00",
-      "07:00",
-      "08:00",
-      "09:00",
-      "10:00",
-      "11:00",
-      "12:00",
-      "13:00",
-      "14:00",
-      "15:00",
-      "16:00",
-      "17:00",
-      "18:00",
-      "19:00",
-      "20:00",
-      "21:00",
-      "22:00",
-      "23:00"
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "hi": 48,
-     "lo": 32,
-     "rain_pct": 98,
-     "rain_in": 0.512,
-     "code": 75,
-     "wind_max_mph": 16,
-     "rain_hours": [
-      "00:00",
-      "01:00",
-      "02:00",
-      "03:00",
-      "04:00",
-      "05:00",
-      "06:00"
-     ]
-    },
-    {
      "date": "2026-12-26",
-     "hi": 45,
-     "lo": 31,
+     "hi": 46,
+     "lo": 32,
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 12,
+     "wind_max_mph": 11,
      "rain_hours": []
     },
     {
      "date": "2026-12-27",
-     "hi": 47,
+     "hi": 44,
      "lo": 37,
-     "rain_pct": 44,
-     "rain_in": 0.291,
+     "rain_pct": 35,
+     "rain_in": 0.457,
      "code": 63,
-     "wind_max_mph": 17,
+     "wind_max_mph": 13,
      "rain_hours": []
     },
     {
      "date": "2026-12-28",
-     "hi": 42,
+     "hi": 40,
      "lo": 33,
-     "rain_pct": 68,
-     "rain_in": 1.748,
-     "code": 63,
-     "wind_max_mph": 27,
+     "rain_pct": 57,
+     "rain_in": 1.453,
+     "code": 73,
+     "wind_max_mph": 25,
      "rain_hours": [
       "02:00",
       "03:00",
@@ -231,12 +210,22 @@
     },
     {
      "date": "2026-12-29",
-     "hi": 38,
-     "lo": 30,
+     "hi": 36,
+     "lo": 29,
      "rain_pct": 19,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 16,
+     "wind_max_mph": 14,
+     "rain_hours": []
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 33,
+     "lo": 27,
+     "rain_pct": 8,
+     "rain_in": 0.0,
+     "code": 2,
+     "wind_max_mph": 12,
      "rain_hours": []
     }
    ]
@@ -245,23 +234,13 @@
    "name": "Stone Harbor",
    "days": [
     {
-     "date": "2026-12-23",
-     "hi": 59,
-     "lo": 46,
-     "rain_pct": 33,
-     "rain_in": 0.0,
-     "code": 3,
-     "wind_max_mph": 25,
-     "rain_hours": []
-    },
-    {
      "date": "2026-12-24",
-     "hi": 62,
-     "lo": 46,
+     "hi": 63,
+     "lo": 50,
      "rain_pct": 100,
-     "rain_in": 1.724,
+     "rain_in": 3.937,
      "code": 65,
-     "wind_max_mph": 41,
+     "wind_max_mph": 38,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -291,10 +270,10 @@
     },
     {
      "date": "2026-12-25",
-     "hi": 46,
+     "hi": 50,
      "lo": 32,
      "rain_pct": 100,
-     "rain_in": 0.638,
+     "rain_in": 0.705,
      "code": 75,
      "wind_max_mph": 20,
      "rain_hours": [
@@ -315,17 +294,17 @@
      "rain_pct": 0,
      "rain_in": 0.0,
      "code": 3,
-     "wind_max_mph": 15,
+     "wind_max_mph": 13,
      "rain_hours": []
     },
     {
      "date": "2026-12-27",
-     "hi": 54,
-     "lo": 42,
-     "rain_pct": 66,
-     "rain_in": 0.634,
-     "code": 82,
-     "wind_max_mph": 21,
+     "hi": 49,
+     "lo": 40,
+     "rain_pct": 57,
+     "rain_in": 1.311,
+     "code": 63,
+     "wind_max_mph": 24,
      "rain_hours": [
       "20:00",
       "21:00",
@@ -335,12 +314,12 @@
     },
     {
      "date": "2026-12-28",
-     "hi": 46,
-     "lo": 33,
-     "rain_pct": 73,
-     "rain_in": 2.323,
-     "code": 65,
-     "wind_max_mph": 32,
+     "hi": 42,
+     "lo": 34,
+     "rain_pct": 63,
+     "rain_in": 1.89,
+     "code": 73,
+     "wind_max_mph": 30,
      "rain_hours": [
       "00:00",
       "01:00",
@@ -361,10 +340,20 @@
     {
      "date": "2026-12-29",
      "hi": 40,
-     "lo": 32,
-     "rain_pct": 9,
+     "lo": 30,
+     "rain_pct": 11,
      "rain_in": 0.0,
-     "code": 1,
+     "code": 3,
+     "wind_max_mph": 18,
+     "rain_hours": []
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 37,
+     "lo": 28,
+     "rain_pct": 8,
+     "rain_in": 0.0,
+     "code": 3,
      "wind_max_mph": 16,
      "rain_hours": []
     }
@@ -375,22 +364,6 @@
   "spot": "Stone Harbor, NJ",
   "days": [
    {
-    "date": "2026-12-23",
-    "best": {
-     "score": 1,
-     "label": "Poor",
-     "hour": "07:00",
-     "ft": 3.3,
-     "period_s": 6,
-     "wind_mph": 14,
-     "wind": "onshore"
-    },
-    "max_ft": 5.0,
-    "sunrise": "07:15",
-    "sunset": "16:40",
-    "water_f": 49
-   },
-   {
     "date": "2026-12-24",
     "best": {
      "score": 1,
@@ -398,7 +371,7 @@
      "hour": "07:00",
      "ft": 10.7,
      "period_s": 9,
-     "wind_mph": 26,
+     "wind_mph": 38,
      "wind": "onshore"
     },
     "max_ft": 11.3,
@@ -414,7 +387,7 @@
      "hour": "07:00",
      "ft": 7.7,
      "period_s": 10,
-     "wind_mph": 15,
+     "wind_mph": 16,
      "wind": "offshore"
     },
     "max_ft": 7.7,
@@ -425,13 +398,13 @@
    {
     "date": "2026-12-26",
     "best": {
-     "score": 5,
-     "label": "Great",
+     "score": 4,
+     "label": "Good",
      "hour": "07:00",
      "ft": 3.8,
      "period_s": 9,
-     "wind_mph": 9,
-     "wind": "offshore"
+     "wind_mph": 10,
+     "wind": "cross"
     },
     "max_ft": 3.8,
     "sunrise": "07:16",
@@ -446,7 +419,7 @@
      "hour": "07:00",
      "ft": 2.8,
      "period_s": 8,
-     "wind_mph": 8,
+     "wind_mph": 12,
      "wind": "cross"
     },
     "max_ft": 2.8,
@@ -462,7 +435,7 @@
      "hour": "07:00",
      "ft": 4.0,
      "period_s": 5,
-     "wind_mph": 26,
+     "wind_mph": 30,
      "wind": "offshore"
     },
     "max_ft": 6.4,
@@ -485,24 +458,25 @@
     "sunrise": "07:17",
     "sunset": "16:44",
     "water_f": 48
+   },
+   {
+    "date": "2026-12-30",
+    "best": {
+     "score": 4,
+     "label": "Good",
+     "hour": "15:00",
+     "ft": 2.9,
+     "period_s": 6,
+     "wind_mph": 16,
+     "wind": "offshore"
+    },
+    "max_ft": 3.1,
+    "sunrise": "07:17",
+    "sunset": "16:45",
+    "water_f": 46
    }
   ],
   "tides": [
-   {
-    "t": "2026-12-23 06:21",
-    "ft": 5.7,
-    "type": "H"
-   },
-   {
-    "t": "2026-12-23 12:56",
-    "ft": -0.6,
-    "type": "L"
-   },
-   {
-    "t": "2026-12-23 18:47",
-    "ft": 3.9,
-    "type": "H"
-   },
    {
     "t": "2026-12-24 00:43",
     "ft": -0.7,
@@ -616,6 +590,26 @@
    {
     "t": "2026-12-29 18:08",
     "ft": -0.3,
+    "type": "L"
+   },
+   {
+    "t": "2026-12-30 00:27",
+    "ft": 4.1,
+    "type": "H"
+   },
+   {
+    "t": "2026-12-30 06:32",
+    "ft": 0.3,
+    "type": "L"
+   },
+   {
+    "t": "2026-12-30 12:40",
+    "ft": 4.0,
+    "type": "H"
+   },
+   {
+    "t": "2026-12-30 19:00",
+    "ft": -0.1,
     "type": "L"
    }
   ]
