@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-23",
-  "written_at": "2026-12-23T11:35:33Z",
-  "headline": "Last dry day before a washout. Run and do errands today",
-  "summary": "Nothing on the calendar and finals are done. It's mild at Villanova, high 61°F and dry until about 8 PM, then heavy rain all day tomorrow.",
+  "date": "2026-12-24",
+  "written_at": "2026-12-24T11:35:32Z",
+  "headline": "About 4 inches of rain today. Stay in if you can",
+  "summary": "It's Christmas Eve with nothing on your calendar. Rain is heavy at Villanova until about 4 PM, eases for a few hours, then comes back around 7 PM.",
   "today": [
     "No events or deadlines on the calendar today",
-    "Morning: send the Brandmeyer email",
-    "Midday: run while it's dry, high 61°F, wind up to 18 mph",
-    "Before 8 PM: finish errands and any driving",
-    "8 PM: rain starts at Villanova and continues through tomorrow"
+    "Morning: heavy rain, a good time to write the Brandmeyer email",
+    "Midday: indoor lift while it's still pouring",
+    "4 PM to 7 PM: likely the only dry window, so do any errands then",
+    "7 PM: rain returns and lasts overnight"
   ],
   "heads_up": [
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 13 days late",
-    "Heavy rain all day Thu, about 2.9 in at Villanova, wind up to 27 mph",
+    "About 4 in of rain at Villanova today, wind up to 22 mph. Avoid driving if you can",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 14 days late",
     "Econ B+ is at risk. You were at 83.5% and needed about a 96 on the final",
-    "Garmin shows no data since Nov 18. Open the app and sync your watch"
+    "Stats B+ is at risk too. You need an 89 average across Exam 2 and Exam 4"
   ],
   "upcoming": [
     "No calendar events in the next 2 weeks",
-    "Thu Dec 24: rain all day. Surf too big at Stone Harbor, up to 11.1 ft",
-    "Fri Dec 25: rain or snow until about 8 AM, high 42°F",
-    "Sat Dec 26: Stone Harbor rated Good at 7 AM, 3.7 ft with 9 mph cross wind",
-    "Sun Dec 27: Stone Harbor rated Great at 2 PM, 2.2 ft with light wind"
+    "Fri Dec 25: rain or snow until about 6 AM, then drying out, high 45°F",
+    "Sat Dec 26: Stone Harbor surf Good at 7 AM, 3.8 ft, 10 mph cross wind",
+    "Sun Dec 27: Stone Harbor surf Good at 7 AM, 2.8 ft, 12 mph cross wind",
+    "Mon Dec 28: heavy snow or rain possible at Villanova, 56% chance, wind to 25 mph",
+    "Tue Dec 29: Stone Harbor surf Good at 10 AM, 2.8 ft, 11 mph offshore wind"
   ],
   "recommendations": [
-    "Send the Brandmeyer email this morning. It's short and it's the one thing overdue",
-    "Get errands and driving done before 8 PM today so you can stay in tomorrow",
-    "For surf this week, pick Sunday afternoon. Water is 49°F, so wear a thick suit",
-    "Enter final scores as they post. You need an 89 on the History final for a B+",
-    "Check off Unit 10 Homework (you logged 100) and Schedule Health Center Appointment"
+    "Send the Brandmeyer email this morning. If you already did, check it off",
+    "Save driving for 4 PM to 7 PM today, or wait until later Friday",
+    "To surf this weekend, go Sunday morning for smaller waves. Water is 49°F, so suit up",
+    "Add final exam scores as they post, including the Stats Exam 2 retake",
+    "Sync your Garmin. It shows no data since Nov 18, so workout picks are guesses"
   ],
   "activity": {
-    "pick": "Run",
-    "title": "Easy 3-mile run around noon",
-    "why": "It's mild and dry until tonight, tomorrow is a washout, and your last logged run was Nov 15, so go easy."
+    "pick": "Lift",
+    "title": "40-minute full body lift around midday",
+    "why": "Heavy rain rules out a run until about 4 PM. If the gym is closed for the holiday, do bodyweight work inside."
   }
 }
