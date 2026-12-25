@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-25T02:59:11Z",
+ "updated": "2026-12-25T10:15:16Z",
  "events": [
-  {
-   "id": "ofcc4525ac8",
-   "src": "outlook",
-   "title": "MSE Project Due",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Physics",
-   "feed": "outlook#6"
-  },
-  {
-   "id": "off96a8b595",
-   "src": "outlook",
-   "title": "Unit 9 Homework",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Statistics",
-   "feed": "outlook#10"
-  },
-  {
-   "id": "oca3bf8a9d1",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-12-03T11:30-05:00",
-   "end": "2026-12-03T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "oa423853b6c",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-12-03T14:30-05:00",
-   "end": "2026-12-03T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o67244951ee",
-   "src": "outlook",
-   "title": "Business Statistics",
-   "start": "2026-12-03T16:00-05:00",
-   "end": "2026-12-03T16:50-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 303B",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "o67a42954e3",
    "src": "outlook",
@@ -329,9 +269,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 27,
+   "count": 22,
    "feeds": 12,
-   "at": "2026-12-25T02:59:13Z"
+   "at": "2026-12-25T10:15:18Z"
   },
   "brightspace": {
    "ok": false,
