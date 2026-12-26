@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-26T02:35:53Z",
+ "updated": "2026-12-26T09:00:31Z",
  "events": [
-  {
-   "id": "o67a42954e3",
-   "src": "outlook",
-   "title": "World History",
-   "start": "2026-12-04T11:45-05:00",
-   "end": "2026-12-04T12:35-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 212",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "o96feb95398",
    "src": "outlook",
@@ -269,9 +257,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 22,
+   "count": 21,
    "feeds": 12,
-   "at": "2026-12-26T02:35:54Z"
+   "at": "2026-12-26T09:00:32Z"
   },
   "brightspace": {
    "ok": false,
