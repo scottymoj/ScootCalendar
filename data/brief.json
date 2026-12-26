@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-25",
-  "written_at": "2026-12-25T11:35:35Z",
-  "headline": "Merry Christmas. Nothing due, and the rain should be done",
-  "summary": "Your calendar is empty today. Villanova dries out this morning with a high of 45°F, so there's room for an easy run.",
+  "date": "2026-12-26",
+  "written_at": "2026-12-26T11:35:33Z",
+  "headline": "Free Saturday, and Stone Harbor surf is Great today and tomorrow",
+  "summary": "Nothing is on your calendar and nothing is due. It's dry and cloudy at Villanova with a high of 43°F, so get outside before Monday's heavy rain.",
   "today": [
     "No events or deadlines on the calendar today",
-    "Early morning: rain or snow should end by about 5 AM, low of 31°F",
-    "Midday: dry with a high of 45°F, the best time to run",
-    "All day: breezy at times, wind up to 17 mph"
+    "7 AM: Stone Harbor surf Great, 3.9 ft at 9 seconds, light 6 mph wind",
+    "9:01 AM: high tide at Stone Harbor, then low at 3:29 PM",
+    "All day: dry and cloudy at Villanova, 31 to 43°F, wind up to 10 mph"
   ],
   "heads_up": [
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 15 days late",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 16 days late",
     "Econ B+ is at risk. You were at 83.5% and needed about a 96 on the final",
     "Stats B+ is at risk. You need an 89 average across Exam 2 and Exam 4",
     "History B+ is close. You averaged 86.5 on quizzes and needed an 89 on the final"
   ],
   "upcoming": [
     "No calendar events in the next 2 weeks",
-    "Sat Dec 26: Stone Harbor surf Good at 7 AM, 3.8 ft, 9 mph cross wind",
-    "Sun Dec 27: Stone Harbor surf Great at 2 PM, 2.6 ft, almost no wind",
-    "Sun Dec 27: rain at Villanova from about 8 PM to 8 AM Monday, over 1 inch",
-    "Mon Dec 28: Stone Harbor surf too big, up to 8.7 ft. Skip it",
-    "Tue Dec 29: Stone Harbor surf Great at 11 AM, 2.4 ft, 6 mph offshore wind"
+    "Sun Dec 27: Stone Harbor surf Great at 7 AM, 2.8 ft, 3 mph wind",
+    "Mon Dec 28: rain at Villanova from 2 AM into the evening, about 1.4 inches",
+    "Mon Dec 28: Stone Harbor surf too big, near 10 ft with 33 mph wind. Skip it",
+    "Tue Dec 29 to Thu Dec 31: Stone Harbor surf Good each morning, 2.5 to 3.8 ft",
+    "Fri Jan 1: Stone Harbor surf Great at 4 PM, 2.2 ft, 8 mph offshore wind"
   ],
   "recommendations": [
-    "Take the day off from work and get outside around midday while it's dry",
-    "If you can get to the shore, surf Sunday around 2 PM. Water is 48°F, so suit up",
-    "Write the Brandmeyer email this weekend. If you already sent it, check it off",
-    "Add your final exam scores as they post so your grades are accurate",
+    "Send the Brandmeyer email today. If you already sent it, check it off",
+    "If you can get to the shore, surf Sunday at 7 AM. It's smaller and calmer than today",
+    "Water is 48 to 49°F, so wear a thick wetsuit, boots and gloves",
+    "Add your final exam scores as they post. All four classes are still missing them",
     "Sync your Garmin. It shows no data since Nov 18, so workout picks are guesses"
   ],
   "activity": {
     "pick": "Run",
     "title": "Easy 2-mile run around midday",
-    "why": "It's dry and near 45°F, and your last logged run was 1.5 miles on Nov 15, so start short."
+    "why": "It's dry with light wind, and your last logged run was 1.5 miles on Nov 15, so keep it short."
   }
 }
