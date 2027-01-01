@@ -1,38 +1,37 @@
 {
-  "date": "2026-12-31",
-  "written_at": "2026-12-31T11:35:41Z",
-  "headline": "Open New Year's Eve. Run today, surf tomorrow if you can",
-  "summary": "Nothing is on your calendar and nothing is due. It's dry and cold at Villanova with a high of 42°F, so it's a good day for an easy run.",
+  "date": "2027-01-01",
+  "written_at": "2027-01-01T11:35:33Z",
+  "headline": "Open New Year's Day. Run today, snow is likely tomorrow morning",
+  "summary": "Nothing is on your calendar and nothing is due. Villanova is dry with a high of 44°F and light wind, so get outside before Saturday's snow.",
   "today": [
     "No events or deadlines on the calendar today",
-    "7:00 AM: Stone Harbor surf is Great, 2.2 ft, 6 mph offshore wind, 48°F water",
-    "All day: dry at Villanova, 31 to 42°F, wind up to 10 mph",
-    "4:46 PM: sunset at Stone Harbor, so get outside before then"
+    "7:00 AM: Stone Harbor surf is Great, 2.4 ft at 12 seconds, light 5 mph wind",
+    "All day: cloudy and dry at Villanova, 31 to 44°F, wind up to 5 mph",
+    "4:47 PM: sunset at Stone Harbor, so get outside before then"
   ],
   "heads_up": [
-    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 21 days late",
+    "Not checked off: Email Mr. Brandmeyer (Dec 10), now 22 days late",
     "Econ B+ is at risk. You were at 83.5% and needed about a 96 on the final",
     "Stats B+ is at risk. You need an 89 average across Exam 2 and Exam 4",
-    "History B+ is close. You were at 86.5% and needed an 89 on the final"
+    "Snow likely Saturday at Villanova, mainly 10 AM to 1 PM, high of 38°F"
   ],
   "upcoming": [
     "No calendar events, quizzes or exams in the next 2 weeks",
-    "Fri Jan 1: dry, 44°F. Stone Harbor surf Great at 7 AM, 2.2 ft, 5 mph wind",
-    "Sat Jan 2: Stone Harbor surf Great at 7 AM, 2.2 ft, but some rain is possible",
-    "Sun Jan 3: Stone Harbor surf Good at 2 PM, 3.2 ft, offshore wind",
-    "Mon Jan 4: rated Good at 7 AM, but 4 ft and building to 5.7 ft",
-    "Tue Jan 5: Stone Harbor surf too big at 5.8 ft. Skip it"
+    "Sat Jan 2: Stone Harbor surf Great at 7 AM, 2.2 ft. Rain likely from 10 AM",
+    "Sun Jan 3: surf rated Fun at 7 AM, but 5.2 ft is big while you're learning",
+    "Mon Jan 4 and Tue Jan 5: surf too big, 7 to 8 ft. Skip both days",
+    "Wed Jan 6: Stone Harbor surf rated Great at noon, but 4.5 ft with 46°F water"
   ],
   "recommendations": [
     "Send the Brandmeyer email today. If you already sent it, check it off",
-    "Run around midday while it's dry, then surf or lift tomorrow",
-    "If you can get to the shore, surf Friday after the 7:18 AM sunrise. Low tide is 8:45 AM",
-    "Water is 48°F Friday, so wear a thick wetsuit, boots and gloves",
+    "Run today while it's dry, then lift indoors Saturday when it snows",
+    "If you can get to the shore, go today or early Saturday, before the swell builds",
+    "Water is 48°F, so wear a thick wetsuit, boots and gloves if you surf",
     "Add your final exam scores, and sync your Garmin. It has no data since Nov 18"
   ],
   "activity": {
     "pick": "Run",
     "title": "Easy 2-mile run around midday",
-    "why": "It's dry with a high of 42°F, and your last logged run was 1.5 miles on Nov 15, so start short."
+    "why": "It's dry and 44°F today with snow likely tomorrow, and your last logged run was only 1.5 miles on Nov 15."
   }
 }
