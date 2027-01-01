@@ -1,54 +1,6 @@
 {
- "updated": "2027-01-01T03:58:23Z",
+ "updated": "2027-01-01T12:36:12Z",
  "events": [
-  {
-   "id": "ob5f5812fa8",
-   "src": "outlook",
-   "title": "Email Mr. Brandmeyer",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "allDay": true,
-   "location": "",
-   "notes": "",
-   "cal": "Coffee Chats",
-   "feed": "outlook#11"
-  },
-  {
-   "id": "o8a75cd95b5",
-   "src": "outlook",
-   "title": "Physics",
-   "start": "2026-12-10T11:30-05:00",
-   "end": "2026-12-10T12:45-05:00",
-   "allDay": false,
-   "location": "John Berry Hall 213",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o126cf9ad03",
-   "src": "outlook",
-   "title": "Macroeconomics",
-   "start": "2026-12-10T14:30-05:00",
-   "end": "2026-12-10T15:45-05:00",
-   "allDay": false,
-   "location": "Bartley Hall 2044",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
-  {
-   "id": "o5fa764d3d8",
-   "src": "outlook",
-   "title": "Business Statistics",
-   "start": "2026-12-10T16:00-05:00",
-   "end": "2026-12-10T16:50-05:00",
-   "allDay": false,
-   "location": "Tolentine Hall 303B",
-   "notes": "",
-   "cal": "Calendar",
-   "feed": "outlook#2"
-  },
   {
    "id": "oc0980e099d",
    "src": "outlook",
@@ -161,9 +113,9 @@
  "sources": {
   "outlook": {
    "ok": true,
-   "count": 13,
+   "count": 9,
    "feeds": 12,
-   "at": "2027-01-01T03:58:24Z"
+   "at": "2027-01-01T12:36:14Z"
   },
   "brightspace": {
    "ok": false,
